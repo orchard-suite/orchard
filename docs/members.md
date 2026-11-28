@@ -194,6 +194,16 @@ Markdown that names the model's boxes by id, so a rename reaches every
 page. Decision records live in a hub too, beside the diagrams of the
 systems they decide about.
 
+Presentations are Vantage's own (decision 0053). A deck is a view of a
+document: slides in Markdown, each drawn in a layout, that embed the
+document's diagrams live. An organization's designers own its styles and
+publish them to its scopes. Reports stay Orrery's: a deck reads one
+through Orrery's API, and its data blocks use the names of an Orrery
+report's blocks. At v4.20.0, read on 2026-11-28, decks are written,
+checked for fit at every save, rendered, and presented. Styles, their
+builder, PowerPoint export and import, and blocks bound to a source are
+on the roadmap.
+
 Vantage analyzes no source code. A code analyzer is an estate's own
 runner, with its own access. It publishes a first set of pages and a
 diagram into the hub. After that, people and coding agents keep them
