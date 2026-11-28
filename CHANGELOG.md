@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.30.0](https://github.com/orchard-suite/orchard/compare/v1.29.0...v1.30.0) (2026-11-28)
+
+### Features
+
+* **orchard:** graft keeps its tickets in vantage ([b38fc05](https://github.com/orchard-suite/orchard/commit/b38fc05b6d0150414e07d3460d7b0ba37912ab43))
+
 ## [1.29.0](https://github.com/orchard-suite/orchard/compare/v1.28.0...v1.29.0) (2026-11-28)
 
 ### Features
