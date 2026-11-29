@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.30.1](https://github.com/orchard-suite/orchard/compare/v1.30.0...v1.30.1) (2026-11-29)
+
+### Bug Fixes
+
+* **orchard:** graft lets a lane allow self approval ([f60907b](https://github.com/orchard-suite/orchard/commit/f60907b5f6dc1a5d1b8e1e19836841ded72f3125))
+
 ## [1.30.0](https://github.com/orchard-suite/orchard/compare/v1.29.0...v1.30.0) (2026-11-28)
 
 ### Features
