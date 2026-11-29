@@ -170,8 +170,10 @@ pushing its items to the catalog (the roadmap).
 It is where an estate runs its programs, agents first (decision 0052).
 People own the work; agents run it under a delegation from the owner, and
 propose what they may not do alone. It takes the place of the trackers
-built for people: a team moves its open work in once, and reads its old
-tracker only while that move waits. At v4.17.1, read on 2026-11-28, an
+built for people, at each team's own pace: a team's tracker may be
+mirrored one way, read-only, for as long as the team keeps it, and the
+team cuts over in one act when it chooses (decision 0057); a team that
+wants no mirror moves its open work in once. At v4.17.1, read on 2026-11-28, an
 agent acts as itself for a person, a claim belongs to one run, an item
 has an owner, a delegation, and a scope, a kind builds on another kind,
 due dates show, and commits on GitHub or GitLab name their item as proof.
@@ -182,6 +184,11 @@ broker are on the roadmap.
 Its server is TypeScript on Bun, read at v4.3.0 on 2026-11-23. It is owed
 in Go, in one release that changes no behavior, after a freeze; its web
 app stays TypeScript (decision 5005).
+
+It is also an estate's wiki, as part of one graph of things, not a
+module beside it (Vantage decision 0004): a page tree, live pages that
+know how fresh they are, comments on a passage, finer access, and shared
+bundles in a Library, all on the roadmap.
 
 Diagrams written in YAML, laid out and scored by the engine, rendered to
 SVG, PNG, or interactive HTML. A hub keeps every version, merges edits, and
