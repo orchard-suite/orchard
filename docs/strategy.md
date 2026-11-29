@@ -45,10 +45,16 @@ at work.
 
 ## Who it is for
 
-Orchard is built for its owner, at home and at the owner's company, so
-neither has to buy a dozen tools to tend a platform. It is not sold, and
-it is not built for the world. Its source is open so anyone may take it
-as it is, and nobody is promised anything (decision 0055).
+Orchard is built for its owner, at home and at work, so no one has to buy
+a dozen tools to tend a platform. It is not sold, and it is not built for
+the world. Its source is open so anyone may take it as it is, and nobody
+is promised anything (decision 0055).
+
+It is built once, general and extensible. The same member serves a person
+working alone with agents and an organization of any size, with its
+departments and teams. What an organization's people need to move onto a
+member, including what they are used to from the tools they use today, is
+a need.
 
 So Orchard competes with nothing. A tool a member replaces is a map of
 what the member could do and a bill it can end, never a list to match. A
