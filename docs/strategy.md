@@ -43,6 +43,18 @@ Orchard is that suite. With it, a person tends the platform in the time
 left over, and spends the rest building their own applications, at home or
 at work.
 
+## Who it is for
+
+Orchard is built for its owner, at home and at the owner's company, so
+neither has to buy a dozen tools to tend a platform. It is not sold, and
+it is not built for the world. Its source is open so anyone may take it
+as it is, and nobody is promised anything (decision 0055).
+
+So Orchard competes with nothing. A tool a member replaces is a map of
+what the member could do and a bill it can end, never a list to match. A
+feature is built because the owner needs it, never because other products
+have it or a category is moving.
+
 ## What Orchard is
 
 - **A gardener's tools, not a platform in a box.** Each member is its own
