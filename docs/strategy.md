@@ -52,8 +52,8 @@ as it is, and nobody is promised anything (decision 0055).
 
 So Orchard competes with nothing. A tool a member replaces is a map of
 what the member could do and a bill it can end, never a list to match. A
-feature is built because the owner needs it, never because other products
-have it or a category is moving.
+feature is built because the owner needs it or wants it, useful or just
+fun, never because other products have it or a category is moving.
 
 ## What Orchard is
 
