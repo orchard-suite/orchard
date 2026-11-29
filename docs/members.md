@@ -381,7 +381,7 @@ against the code and its history. It writes a verdict and a plan in two
 documents: a brief its approvers read in two minutes, and a build plan its
 builder follows. In a lane whose plans wait, a
 feature, or any change in behaviour, waits for the program's approvers,
-and each answer they give is the plan's next round. The person who asked never decides it. A second
+and each answer they give is the plan's next round. The person who asked decides it only in a lane an admin marks to allow it. A second
 agent builds the approved plan.
 
 A machine judges the diff, not what the agent says about it. A clear
