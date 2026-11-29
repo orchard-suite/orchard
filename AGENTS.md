@@ -36,9 +36,23 @@ Never bring a records folder, a roadmap file, or a diagram file back here;
   version or a commit read from the member's repository. The roadmap's
   page, `roadmap.md` in the document, lives only in the hub.
 - **The diagrams**: the document `orchard`. Its views are edited in the
-  hub. Its other pages are copies of `docs/*.md`: when a document here
-  changes, save the same text as its page in the same pass, and never
-  edit those pages in the hub.
+  hub.
+- **The documents**: each file in `docs/` is copied to a page in the hub
+  (decision `ORC-0056`). When one changes here, save the same text as its
+  page in the same pass, and never edit those pages in the hub.
+
+  | File | Document in the hub | Page |
+  |---|---|---|
+  | `docs/pillars.md` | `orchard`, beside its pictures | `pillars.md` |
+  | `docs/members.md` | `orchard`, beside its pictures | `members.md` |
+  | `docs/seam.md` | `orchard`, beside its pictures | `seam.md` |
+  | `docs/strategy.md` | `strategy` | `strategy.md` |
+  | `docs/quality.md` | `quality` | `quality.md` |
+  | `docs/garden.md` | `garden` | `garden.md` |
+  | `docs/seam-audit.md` | `seam-audit` | `seam-audit.md` |
+
+  Each document sits in the same workspace as `orchard`. A new document that walks one of the map's pictures is a page of
+  `orchard`; any other is a pages document of its own in the workspace.
 
 ## How a decision arrives
 

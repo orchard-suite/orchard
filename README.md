@@ -91,8 +91,9 @@ them. `docs/members.md` lists the whole shed.
 The suite's decision records, its roadmap, and its diagrams live in a
 Vantage hub, not in this repository (decision 0027). `vantage.yaml` names
 them: the registry `ORC`, where decision 4005 is `ORC-4005`; the roadmap
-kind `ORCR`; and the document `orchard`, whose pages are the documents in
-`docs/`. It names no hub: the estate that keeps them maps this repository
+kind `ORCR`; and the document `orchard`, the suite's pictures. The
+documents in `docs/` are pages in the same workspace (decision 0056). It
+names no hub: the estate that keeps them maps this repository
 to its hub in its own settings, and nothing is copied to another hub. This
 repository's history still holds the records and the roadmap as they stood
 before the move.
