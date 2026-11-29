@@ -106,12 +106,13 @@ fun, never because other products have it or a category is moving.
 - **One gate.** Sign-in, sessions, tokens, and the agent door's sign-in
   server are written once, in Go, in the kit, and every member links
   them in (decisions 1005 and 5005).
-- **Sized for a company, not a household.** Every member is designed and
-  measured for one estate of 150 people after ten years: a million things
-  in the catalog, a hundred changes a second, a hundred thousand diagrams.
-  A small estate is where a change is tried, never proof that a member is
-  fast enough. Every kind of record says whether it levels off or grows
-  without end, and if it grows, how it ages out (decision 1006).
+- **Sized for any organization.** Every member is measured at three
+  sizes, 100, 1,000, and 10,000 people after ten years, and must hold at
+  the largest: 70 million things in the catalog, 7,000 changes a second,
+  7 million diagrams. A small estate is where a change is tried, never
+  proof that a member is fast enough. Every kind of record says whether it
+  levels off or grows without end, and if it grows, how it ages out
+  (decision 1009).
 - **Actions, not a command line.** A command line that only calls a
   member's API is a tool for operations, and the console's actions take
   its place. A command line stays where it works on the files of the
@@ -358,9 +359,11 @@ Decision 1005 writes the gate once, in Go. Decision 5005 has since made
 it a library every member links, and closed its question on a Go core.
 It leaves one: where the gate keeps tokens and sessions.
 
-Decision 1006 sets the scale target: one estate of 150 people after ten
-years. It leaves three: each member's speed limits at the target, how
-often the benchmark runs, and the target for the record and for usage.
+Decision 1006 set the scale target at one estate of 150 people after ten
+years. Decision 1009 replaces it with three sizes, 100, 1,000, and 10,000
+people, and makes the largest the target. It leaves the same three: each
+member's speed limits at each size, how often the benchmark runs, and the
+target for the record and for usage.
 
 Decision 5005 re-cores Orrery and Vantage in Go, each in one release that
 changes no behavior, after a freeze, with the store left as it is. It
