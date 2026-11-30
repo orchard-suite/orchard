@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.30.3](https://github.com/orchard-suite/orchard/compare/v1.30.2...v1.30.3) (2026-11-30)
+
+### Bug Fixes
+
+* **orchard:** trellis judges by vantage's standard ([866194a](https://github.com/orchard-suite/orchard/commit/866194af3e947d2733ca2bf391cced18119d5a66))
+
 ## [1.30.2](https://github.com/orchard-suite/orchard/compare/v1.30.1...v1.30.2) (2026-11-30)
 
 ### Bug Fixes
