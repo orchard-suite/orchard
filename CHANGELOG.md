@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.30.2](https://github.com/orchard-suite/orchard/compare/v1.30.1...v1.30.2) (2026-11-30)
+
+### Bug Fixes
+
+* **orchard:** release through the pipeline kit ([f9fb2c1](https://github.com/orchard-suite/orchard/commit/f9fb2c15b49a3e4213a672755473e329474624d6))
+
 ## [1.30.1](https://github.com/orchard-suite/orchard/compare/v1.30.0...v1.30.1) (2026-11-29)
 
 ### Bug Fixes
