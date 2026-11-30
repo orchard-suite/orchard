@@ -124,5 +124,7 @@ verifies. Commit as `<type>(orchard): <description>`:
 - `fix`: a corrected fact.
 - `docs`: wording only.
 
-A landed `feat` or `fix` releases. CI runs the document check, then
-versions the plugin; never version by hand.
+A landed `feat` or `fix` releases. CI verifies the landing proof and
+versions the plugin through the pipeline kit (`orchard-suite/pipelines`),
+and runs the document check beside it as a witness; never version by
+hand.
