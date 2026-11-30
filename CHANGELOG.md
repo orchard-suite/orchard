@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.30.4](https://github.com/orchard-suite/orchard/compare/v1.30.3...v1.30.4) (2026-11-30)
+
+### Bug Fixes
+
+* **orchard:** the activity logs are read now ([fc0c0c6](https://github.com/orchard-suite/orchard/commit/fc0c0c624c402a164ca040d11a7c5f852e933b53))
+
 ## [1.30.3](https://github.com/orchard-suite/orchard/compare/v1.30.2...v1.30.3) (2026-11-30)
 
 ### Bug Fixes
