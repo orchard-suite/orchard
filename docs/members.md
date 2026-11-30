@@ -51,7 +51,7 @@ is owed (the roadmap).
 | My Apps | Orrery's catalog and actions | Orrery (its list of applications) |
 | Tally | Orrery's catalog and the bill in it, Prometheus | Orrery (cost on each namespace), metrics over OTLP |
 | Annals | none | none; everyone posts to it |
-| Trellis | Orrery, Prometheus, Loki, Tempo, policy reports, the forge, the registry, the vault, Azure Policy | Orrery (open findings, verdicts, packs, and, when named, every rule and every waiver it weighed) |
+| Trellis | Orrery, Prometheus, Loki, Tempo, policy reports, the forge, the registry, the vault, Azure Policy, Vantage (the standard's edition and its exceptions) | Orrery (open findings, verdicts, packs, and, when named, every rule and every waiver it weighed) |
 | Muster | the forges, the identity provider (to sign in to a forge), Orrery's Argo syncs and incidents, each machine's report through Tender | Orrery (repositories, pipelines, services, deployments, issues, and each machine's checkouts) |
 | Dispatch | Orrery, Alertmanager, the events products send it | Annals, Orrery (every incident), an estate's chat, mail, and text services (each product's notices, to channels and to people) |
 | Graft | Orrery's actions and catalog, Dispatch's incidents, Vantage's change feed (what people say on its tickets, by a sweep), the forge (GitHub and GitLab), the agent runtime | Annals (every step of a request), Orrery (a lane's action, each plan's run, and each request as a record), Dispatch (its notices, and each release as a change), Vantage (each request's ticket as an item in its repository's work kind: its notes, claims, questions, and moves), the forge (the commits it lands) |
@@ -156,8 +156,8 @@ the catalog, judges nothing, and enforces nothing. Its own records say how
 2026-11-27, all of it is built: the scope tree, positions, standards and
 their editions, lines that every scope below inherits, conflicts sent to a
 steward, a workspace bound by its owner and the program it serves, and
-exceptions a line's steward grants. Trellis does not read the exceptions
-yet (the roadmap).
+exceptions a line's steward grants. Since Trellis v6.5.0, Trellis
+installs a scope's edition and takes its exceptions from Vantage alone.
 
 It also holds an estate's plan and its work (decision 0051): roadmaps
 whose state is read from proof, and work items whose kinds and lifecycles
@@ -269,15 +269,19 @@ One judge over an estate's standards. Vantage defines the standards, and
 Trellis judges whether they hold (decision 4008). Its packs are the rules
 that check a standard, kept as data: security, telemetry, build,
 interfaces, catalog, access, alerts, delivery, and one that judges a Graft
-program today. Today it reads them from its own repository; it owes
-reading them from a Vantage edition, and taking exceptions from Vantage
-(the roadmap). It ships them as built-in sets, the way a cloud policy
-engine ships built-in initiatives: a new estate starts with the baseline
-set adopted, and adopts, configures, or disables any set in its own
-standard (decision 4008).
+program. Since v6.5.0, read on 2026-11-29, it installs the packs a
+standard's edition pins, by version and hash, and runs each pack's
+failing, passing, and no-data cases first; an edition that fails keeps
+the one in force. Each verdict names the line it judges. Vantage is its
+one store of exceptions: a waiver from any other store counts only with
+an exception of the same end behind it. It ships built-in sets, the way a
+cloud policy engine ships built-in initiatives: two today, baseline and
+desks. A new estate is judged by the baseline set at its top scope until
+its standard pins otherwise, and adopts, configures, or disables any set
+there (decision 4008).
 The same packs run on the board, by hand, and in a repository's pipeline, so
 they cannot disagree. Every rule ships a failing, a passing, and a no-data
-fixture. Waivers carry a reason, an owner, and an end date. The
+fixture. Exceptions carry a reason, an owner, and an end date. The
 access pack judges access grants and how old each application's access
 review is (decision 2001).
 
