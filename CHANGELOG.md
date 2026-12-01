@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.31.0](https://github.com/orchard-suite/orchard/compare/v1.30.4...v1.31.0) (2026-12-01)
+
+### Features
+
+* **orchard:** my apps fronts the service catalog ([6ef75e9](https://github.com/orchard-suite/orchard/commit/6ef75e9e8080029519aa720bd7257cb03f391cfe))
+
 ## [1.30.4](https://github.com/orchard-suite/orchard/compare/v1.30.3...v1.30.4) (2026-11-30)
 
 ### Bug Fixes
