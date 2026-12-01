@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.32.0](https://github.com/orchard-suite/orchard/compare/v1.31.0...v1.32.0) (2026-12-01)
+
+### Features
+
+* **orchard:** whoever changes a bed is a farmer ([8f3b114](https://github.com/orchard-suite/orchard/commit/8f3b1141bf9f184b10b76fc19002d0b6ec0d99fc))
+
 ## [1.31.0](https://github.com/orchard-suite/orchard/compare/v1.30.4...v1.31.0) (2026-12-01)
 
 ### Features
