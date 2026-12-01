@@ -48,7 +48,7 @@ is owed (the roadmap).
 | --- | --- | --- |
 | Orrery | the forge's actions, Annals events, Graft's jobs, Alertmanager; each estate's activity logs, through a reader for each kind of log (decision 6006) | Annals, Dispatch (every action run, as events; every write an activity log records, as `change.written`) |
 | Vantage | Orrery's catalog | none; an inventory of its workspaces is owed (decision 1001) |
-| My Apps | Orrery's catalog and actions | Orrery (its list of applications) |
+| My Apps | Orrery's catalog and actions, Graft's requests, and, when an estate maps them, its service offerings | Orrery (its list of applications), Graft (a person's report about an app), Vantage (a person's ask about a service offering, as a request, decision 1010) |
 | Tally | Orrery's catalog and the bill in it, Prometheus | Orrery (cost on each namespace), metrics over OTLP |
 | Annals | none | none; everyone posts to it |
 | Trellis | Orrery, Prometheus, Loki, Tempo, policy reports, the forge, the registry, the vault, Azure Policy, Vantage (the standard's edition and its exceptions) | Orrery (open findings, verdicts, packs, and, when named, every rule and every waiver it weighed) |
@@ -80,7 +80,7 @@ the file as it was. Read from each repository on 2026-11-22.
 | Graft | One SQLite file. | v6.6.0 |
 | Muster | One SQLite file. | v3.1.0 |
 | Tally | One SQLite file for what agents used, only when an estate sets it. | v0.0.45 |
-| My Apps | None. Its list lives in Orrery. | v0.0.47 |
+| My Apps | None. Its list lives in Orrery. | v1.1.0 |
 | Annals | ClickHouse today. It owes a move to Postgres: the events add-only and split by month behind a port of their own, with a columnar store as a later step on a measurement (decision 3005). | v1.0.2 |
 
 ## Each app
@@ -232,11 +232,16 @@ follow a problem across it.
 ### My Apps: Catalog, its front page
 
 The front page. One tile per application a person may open, each with live
-status, and a landscape of everything the estate offers. It has no
-database: its list lives in Orrery.
+status, and a landscape of everything the estate offers. Things you can do
+lists the Orrery actions the person may run. When an estate maps its
+service catalog, a Services page lists what each department offers: do it
+yourself opens the offering's Orrery action, and Ask files a request in
+Vantage for the person, labelled with the offering and the way (decision
+1010). It has no database: its list lives in Orrery.
 
-Tending job: sense. It is where customers arrive. It gives them no way
-yet to say what they need.
+Tending job: sense. It is where customers arrive, and where they say what
+they need: a problem with an application goes to Graft, and an ask for a
+service goes to Vantage.
 
 ### Tally: Cost
 
