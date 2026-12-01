@@ -17,7 +17,7 @@ the same pass (decision `ORC-0048`).
 | --- | --- |
 | What is the suite, and who are its members | `README.md` |
 | Why it exists, what it will and will not become | `docs/strategy.md` |
-| The framework and its words (bed, grower, gardener, the five moves) | `docs/garden.md` |
+| The framework and its words (bed, farmer, gardener, the five moves) | `docs/garden.md` |
 | Each app: what it reads, writes, and tends | `docs/members.md` |
 | The pillars, what covers each, what is missing | `docs/pillars.md` |
 | How an estate keeps quality when agents write most changes | `docs/quality.md` |

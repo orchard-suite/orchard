@@ -191,7 +191,7 @@ Decision 0007 puts sensing first. A gardener cannot tend what it cannot
 see, and the suite already holds the catalog the other steps need. The
 steps keep their numbers. Their names follow the new map.
 
-1. **Friction (Flow).** Count where growers get stuck: retries, stops,
+1. **Friction (Flow).** Count where farmers get stuck: retries, stops,
    redirects, and failed tool calls per session, as plain numbers on each
    repository. Nothing measures this today. A new, small source will, with
    no pages of its own (decision 4001). It is not built.

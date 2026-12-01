@@ -21,8 +21,9 @@ does.
 ## Words
 
 - **Bed**: one repository. It is the unit a gardener tends.
-- **Grower**: whoever makes changes in a bed. One person, or one agent
-  session.
+- **Farmer**: whoever makes changes in a bed. One person, or one agent
+  session. A farmer works one bed; a gardener keeps the whole garden
+  (decision 0058).
 - **Gardener**: whoever tends the beds. A platform team, or one person in
   the time left over.
 - **Seed**: a template a new bed starts from. A good seed arrives with its
@@ -31,13 +32,13 @@ does.
   first, before every bed gets it.
 - **Weed**: something that should not grow, and spreads when copied. A
   lint suppression, a skipped test, a copied block, a waiver with no end.
-- **Stem**: the thing that taught a grower to make the weed. An example in
+- **Stem**: the thing that taught a farmer to make the weed. An example in
   the bed, a line in an instruction file, a slow tool, a missing check.
-- **Owner**: whoever answers for what a bed is meant to be. A grower
+- **Owner**: whoever answers for what a bed is meant to be. A farmer
   changes a bed. An owner says what must stay true in it.
 - **Law**: a rule that must stay true in a bed, written as a check that
   runs, and kept where only the bed's owners change it. A law is a fence a
-  grower cannot move.
+  farmer cannot move.
 - **Class**: what a bed's worst plausible failure costs, and how hard it
   is to undo. It sets how much proof a change needs.
 - **Escape**: a defect that reached the people who use the software.
@@ -49,12 +50,12 @@ hard they hold.
 
 | Material | What it is | How hard it holds | Examples |
 | --- | --- | --- | --- |
-| **Soil** | What a grower reads before and while it works. | It shapes. A grower may ignore it. | Instruction files, the code already in the bed, docs, error messages. |
+| **Soil** | What a farmer reads before and while it works. | It shapes. A farmer may ignore it. | Instruction files, the code already in the bed, docs, error messages. |
 | **Stake** | A measured number in the path of work, with a budget. | It shows. Work that breaks the budget is seen at once. | A test run under 60 seconds, a bundle under 200 KB, an error budget. |
 | **Fence** | A boundary that holds whether anyone reads it or not. | It stops. | A required check, a signed image at admission, a permission, a law. |
 
 Most of a bed is soil, and the code already there is the strongest soil of
-all. A grower follows the example in front of it before the rule above it.
+all. A farmer follows the example in front of it before the rule above it.
 
 ## Five moves
 
@@ -64,7 +65,7 @@ Tending is one loop.
   Sense -> Trace -> Fix -> Stake -> Prune -> Sense
 ```
 
-1. **Sense.** See where growers struggle and where weeds appear. Agents
+1. **Sense.** See where farmers struggle and where weeds appear. Agents
    send no support tickets, so the gardener has to look.
 2. **Trace.** Follow one weed back to its stem. Ask what taught it.
 3. **Fix.** Fix the stem, and every copy of the weed, in one pass.
@@ -83,7 +84,7 @@ top.
 3. **Add a stake.** Measure it, with a budget.
 4. **Add a fence.** Block it. A law is this rung: one escape, one law.
 5. **Add an instruction.** Last, because soil grows with every line and a
-   grower reads less of it each time.
+   farmer reads less of it each time.
 
 ## Three numbers
 
@@ -92,8 +93,8 @@ scores.
 
 | Number | What it measures | Plain name in a table or an API |
 | --- | --- | --- |
-| **Loop** | How long a grower waits for an answer after a change. | Median pipeline duration; median local test time. |
-| **Friction** | How often a grower gets stuck. | Retries, stops, redirects, and failed tool calls per session. |
+| **Loop** | How long a farmer waits for an answer after a change. | Median pipeline duration; median local test time. |
+| **Friction** | How often a farmer gets stuck. | Retries, stops, redirects, and failed tool calls per session. |
 | **Weeds** | How much there is that should not grow. | Counts by kind: lint suppressions, skipped tests, open waivers. |
 
 The delivery measures stay: deploy frequency, lead time, change failure
@@ -105,7 +106,7 @@ worse is being gamed.
 
 The same words cover serving customers, not only building for them.
 
-- A customer is a grower.
+- A customer is a farmer.
 - An incident is a weed. Its postmortem is a trace, and the ladder picks
   the fix. A new runbook is the last rung, not the first.
 - An incident a change caused is an escape. How rare escapes are, and how
@@ -129,7 +130,7 @@ parts of quality the same way.
 | --- | --- | --- | --- |
 | Sense what exists and its health | Orrery, Muster, Dispatch | Covered | |
 | Sense what it costs | Tally | Partial | Model work is counted by conversation, not by its unit, and nothing watches its shapes. Judged again on 2026-11-25, by decision 4007. |
-| Sense what growers did | Annals | Partial | Only Orrery, Dispatch, and Graft say they post to it. |
+| Sense what farmers did | Annals | Partial | Only Orrery, Dispatch, and Graft say they post to it. |
 | Sense friction | Nothing | Gap | No member counts retries, stops, or failed tool calls. A new, small source will, and Orrery will show its numbers (decision 4001). It is not built. |
 | Trace a weed to its stem | Dispatch's postmortems, Annals | Partial | A postmortem traces an incident. Nothing links a weed in code to what taught it. |
 | Fix at the source, everywhere | Orrery's actions, Graft | Partial | An action can ask a backend to change many beds. Graft has an agent change one bed per request (decision 0009). No member finds every copy of a weed. |
@@ -170,7 +171,7 @@ plain names.
 
 ## The shed
 
-Some tending tools are not services. A grower or a gardener installs them
+Some tending tools are not services. A farmer or a gardener installs them
 on a machine: a CLI, a desktop app, a skill. They are not members, because
 the membership test in `seam.md` is for services an estate runs. They are
 listed in `members.md` under "The shed", each with the job it does.

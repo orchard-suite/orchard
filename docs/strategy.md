@@ -12,9 +12,9 @@ What do we have? What did we decide, and where are we going? What does
 it cost? Is it healthy? Is it safe? Are we shipping? Who, or which agent,
 changed what?
 
-Then it asks the questions the old tools never did. Where do growers
+Then it asks the questions the old tools never did. Where do farmers
 struggle? What taught this mistake? Is the loop fast? What should be cut
-back? A grower is whoever changes a repository: a person, or an agent
+back? A farmer is whoever changes a repository: a person, or an agent
 session. Agents make these questions urgent. An agent copies a bad example
 faster than a person, pays a slow test loop on every change, and never
 sends a support ticket to say it was stuck.
@@ -207,7 +207,7 @@ fun, never because other products have it or a category is moving.
 ## How it grows
 
 1. **Sense friction first.** `garden.md` rates each tending job. Friction
-   is the one number nothing measures: how often a grower gets stuck. A
+   is the one number nothing measures: how often a farmer gets stuck. A
    gardener cannot tend what it cannot see. A new, small source will count
    it and write it to the catalog, with no pages of its own (decision
    4001). It is not built.
@@ -463,7 +463,7 @@ tells a member from an estate's own app, for a member that changes
 repositories, or for an agent runtime reached through an adapter.
 Decision 0009 sets those. Nor has it a principle that defines quality, for
 bounding a change in place of inspecting it, for a law as a check its
-grower cannot change, for a ladder of proof, for counting what checking
+farmer cannot change, for a ladder of proof, for counting what checking
 costs and catches, or for a pillar on quality. Decision 4002 sets those.
 Nor has it a principle that a request is evidence and not a specification, that
 an owner judges a brief of the plan and never the code, or for the kind of

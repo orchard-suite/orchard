@@ -53,7 +53,7 @@ A change has five bounds:
 A change can pass every law and still make the software worse. A person
 asks for ten special cases. An agent builds all ten, with tests. Nothing
 that was promised broke, and the system now has ten rules where one would
-do. The next grower copies them. No law catches this. A plan does
+do. The next farmer copies them. No law catches this. A plan does
 (decision 4003).
 
 - **A request is evidence, not a specification.** It says a problem
@@ -84,10 +84,10 @@ intent, once, on a page. A machine judges the code, every time.
 | Role | Who | What they own |
 | --- | --- | --- |
 | **Owner** | Whoever answers for what a bed is meant to be. A product owner for one bed, the gardener for the estate. | The laws. |
-| **Grower** | A person or an agent session. | The code, and the working tests it writes to check itself. |
-| **Gate** | The pipeline, the runner that lands a change, and the judge. | Running the checks, from where a grower cannot reach. |
+| **Farmer** | A person or an agent session. | The code, and the working tests it writes to check itself. |
+| **Gate** | The pipeline, the runner that lands a change, and the judge. | Running the checks, from where a farmer cannot reach. |
 
-One rule joins them: **nobody marks their own work.** A grower never
+One rule joins them: **nobody marks their own work.** A farmer never
 changes a law in the change that law judges.
 
 The gate is not a new service. An estate's pipeline is already one. So is
@@ -110,7 +110,7 @@ A **law** is a rule that must stay true in a bed. It has three parts:
 - a home on a path that only the bed's owners change.
 
 A law is a fence, in the words of `garden.md`: it holds whether anyone
-reads it or not. A working test is not a law. A grower writes working
+reads it or not. A working test is not a law. A farmer writes working
 tests, changes them freely, and may be wrong in them. Both are needed. An
 agent needs working tests to check itself as it goes. An owner needs laws,
 because a test its author can edit proves only that the author agreed with
@@ -150,7 +150,7 @@ One judge reads both, so an agent and a person read one verdict.
 Not from imagination. A law comes from one of two places:
 
 1. **A decision.** A decision record says why. Where the decision can be
-   checked, a law checks it. A decision with no check is soil: a grower
+   checked, a law checks it. A decision with no check is soil: a farmer
    may ignore it. The folder of decision records is itself a protected
    path.
 2. **An escape.** When a defect reaches people, its trace ends in one
@@ -181,7 +181,7 @@ environment that can run it, or it waits for a person.
 
 ### The door
 
-Sometimes a law and a task disagree. Then the grower stops and asks. It
+Sometimes a law and a task disagree. Then the farmer stops and asks. It
 does not bend the code to fit, and it does not touch the law. The owner
 rules: the task changes, or the law changes by the owner's hand.
 
@@ -439,7 +439,7 @@ This table rates the parts that produce it.
 | Bound reach | Graft | Partial | Graft holds each repository's protected paths to the lane an admin marks. Outside the desk the fence is the forge's own, and on some forges it needs a paid plan. |
 | The estate's laws | Trellis | Covered | Nine packs, the same in the board and in a pipeline. Each rule ships a failing, a passing, and a no-data fixture. |
 | A bed's laws | Nothing | Gap | No member reads which of a repository's checks are laws, or judges whether an owner changed them. |
-| The door | Graft | Partial | A build that touches a protected path its plan did not name stops, and Graft asks again. A grower outside the desk has no door but a person. |
+| The door | Graft | Partial | A build that touches a protected path its plan did not name stops, and Graft asks again. A farmer outside the desk has no door but a person. |
 | Class | Trellis's catalog pack | Partial | The pack checks that an app in the catalog has a tier: how much it matters when the app is down. No member reads a class to set the rigor of a change. |
 | Who must see a change | Orrery's approvals | Partial | Orrery asks a person by an action's rules alone. Nothing reads what a change does, so every apply asks, whatever it does. Decisions 6003 and 6004 owe the statement, the judge, and the watch. A change made outside any writer is read from the estate's activity logs, kept as an unstated change, and watched (decision 6006; Orrery v3.7.1, Annals v1.7.1, Dispatch v1.6.1). |
 | Red, then green | Graft | Partial | Asked of every small fix. Not asked of a feature. Since v6.6.0 every criterion of a plan needs a proof before a build lands: a test that shows it, or a screenshot, or an approver's waiver. |
