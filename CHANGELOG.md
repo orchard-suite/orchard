@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.33.0](https://github.com/orchard-suite/orchard/compare/v1.32.0...v1.33.0) (2026-12-02)
+
+### Features
+
+* **orchard:** adoption is counted per feature ([54fb080](https://github.com/orchard-suite/orchard/commit/54fb080ad8d884ad1ab0d50401f61642d9f683ce))
+
 ## [1.32.0](https://github.com/orchard-suite/orchard/compare/v1.31.0...v1.32.0) (2026-12-01)
 
 ### Features
