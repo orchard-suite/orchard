@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.34.0](https://github.com/orchard-suite/orchard/compare/v1.33.0...v1.34.0) (2026-12-02)
+
+### Features
+
+* **orchard:** graft is the desk for all agent work ([90f77d2](https://github.com/orchard-suite/orchard/commit/90f77d2353f9aaabaa6c39706679b5c1bb52cff4))
+
 ## [1.33.0](https://github.com/orchard-suite/orchard/compare/v1.32.0...v1.33.0) (2026-12-02)
 
 ### Features
