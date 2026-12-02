@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.35.2](https://github.com/orchard-suite/orchard/compare/v1.35.1...v1.35.2) (2026-12-02)
+
+### Bug Fixes
+
+* **orchard:** ion is archived; graft drives claude code ([f8957da](https://github.com/orchard-suite/orchard/commit/f8957da158fd1cbafad1e9088218860c73507b20))
+
 ## [1.35.1](https://github.com/orchard-suite/orchard/compare/v1.35.0...v1.35.1) (2026-12-02)
 
 ### Bug Fixes
