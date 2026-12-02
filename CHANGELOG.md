@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.34.1](https://github.com/orchard-suite/orchard/compare/v1.34.0...v1.34.1) (2026-12-02)
+
+### Bug Fixes
+
+* **orchard:** the starter starts agent sandboxes ([4c04730](https://github.com/orchard-suite/orchard/commit/4c04730a3b4a10397829776cc3f8ea25a4a8b702))
+
 ## [1.34.0](https://github.com/orchard-suite/orchard/compare/v1.33.0...v1.34.0) (2026-12-02)
 
 ### Features
