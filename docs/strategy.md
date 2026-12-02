@@ -369,9 +369,9 @@ hands an item in a hub to a template's agent, and no member calls Graft.
 No credential enters a sandbox: a gate inside Graft gives each tool call
 its authority. The estate brings its sandbox service, and its sign-in
 provider gives an agent a pass to act for a person who consented. The
-crossings of the seam become thirteen. It leaves two: whether Orrery's
-starter can hold a sandbox Graft drives for hours, and which checks an
-agent template's release must pass.
+crossings of the seam become thirteen. It leaves one: which checks an
+agent template's release must pass. Decision ORY-4005 settles the
+other: Orrery's starter starts each agent sandbox.
 
 Decision 1005 writes the gate once, in Go. Decision 5005 has since made
 it a library every member links, and closed its question on a Go core.
