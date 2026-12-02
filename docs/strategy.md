@@ -124,9 +124,12 @@ fun, never because other products have it or a category is moving.
   that replaces its members' own pages. A gardener acts on many beds
   through Orrery's actions, and opens a member for what only its panel
   shows (decision 1002).
-- **One pair of hands.** Graft takes a request to change a repository
-  that exists. An agent makes the change, and Graft lands it and watches
-  it ship (decision 0009).
+- **One pair of hands.** Graft is the desk an agent works at. Today it
+  takes a request to change a repository that exists. An agent makes the
+  change, and Graft lands it and watches it ship (decision 0009). It will
+  take every other kind of work an estate hands an agent: an item in a
+  hub, worked from an agent template the estate writes, in a sandbox that
+  holds no credential. That is owed (decision 0060).
 - **No seeds of its own.** A template a new repository starts from carries
   an estate's own choices. It stays with the estate, and an Orrery action
   plants it (decision 4001).
@@ -184,14 +187,16 @@ fun, never because other products have it or a category is moving.
 - **Not an agent runtime.** Bring the runtime. The suite senses what
   agents do and shapes the beds they work in. Graft starts agent
   sessions on the runtime an estate brings, and the suite builds none
-  (decision 0009).
+  (decision 0009). The estate also brings the service its agent
+  sandboxes come from (decision 0060).
 - **Not a test runner or a code reviewer.** Bring your test tools and
   your break-it engine. Bring the tool that stands up an environment, or
   take Rootstock's (decision 0028). The suite judges what they report. No member gates a change
   on a person's or a model's opinion of the code (decision 4002).
 - **Not a controller.** Nothing in the suite changes a repository on its
   own. A person or an agent starts an action, and the action is recorded.
-  Graft is held to this: it changes a repository only when asked.
+  Graft is held to this: an agent works only on what a person asked for
+  or handed to it.
 - **Not a server on a person's machine.** What a member reads from a
   machine comes through one small device agent, Tender, which only
   reports (decisions 0018 and 5003).
@@ -355,6 +360,19 @@ events: Orrery's actions and sources, Rootstock's drift and applies, and
 Trellis's judging. A clock is only the net, and a net that finds what no
 event said is a finding. The crossings of the seam become eleven.
 
+Decision 0060 makes Graft the desk for every kind of agent work, not
+only a change to a repository. The line between Change's two apps moves
+to who does the work: an agent's work goes to Graft, and a fixed
+script's stays with Orrery's actions engine. An estate writes an agent
+template for each kind of agent, and the suite ships none. A person
+hands an item in a hub to a template's agent, and no member calls Graft.
+No credential enters a sandbox: a gate inside Graft gives each tool call
+its authority. The estate brings its sandbox service, and its sign-in
+provider gives an agent a pass to act for a person who consented. The
+crossings of the seam become thirteen. It leaves two: whether Orrery's
+starter can hold a sandbox Graft drives for hours, and which checks an
+agent template's release must pass.
+
 Decision 1005 writes the gate once, in Go. Decision 5005 has since made
 it a library every member links, and closed its question on a Go core.
 It leaves one: where the gate keeps tokens and sessions.
@@ -441,8 +459,10 @@ fourth, and decision 0018 for the seventh:
   test of one app per pillar. The other eight are properties and outcomes.
 - `keep-every-estate-on-its-own-side-of-a-seam-with-a-closed-li`: the
   principle closes the list of crossings at eight. The suite adds a ninth, the
-  agent runtime, a tenth, events on a message broker (decision 1004), and an
-  eleventh, the estate's own events on that broker (decision 1008).
+  agent runtime, a tenth, events on a message broker (decision 1004), an
+  eleventh, the estate's own events on that broker (decision 1008), a
+  twelfth, the sandbox service, and a thirteenth, an agent's pass at the
+  sign-in provider (decision 0060).
 - `the-platform-s-own-software-is-a-pillar-kit-engine-interface`: the
   principle treats the kit, the engine, and interfaces as three pillars. Here
   the kit and the interface shape are properties, and the engine is a

@@ -42,6 +42,8 @@ Only these. Each is a contract the product owns and documents.
 | Estate events | estate to product | the estate's own change events (its cloud's event service, its forge's webhooks, its cluster's watch), on the broker it brings, in the CloudEvents envelope; work starts from them and a clock is only the net (decision 1008) |
 | The forge | product to estate | through an adapter per forge, never one forge's API in the core |
 | The agent runtime | product to estate | through an adapter per runtime; the estate brings the runtime and the suite builds none (decision 0009) |
+| The sandbox service | product to estate | through an adapter per service; the estate brings the place its agent sandboxes run, and the suite builds none (decision 0060). Owed in Graft |
+| An agent's pass | product to estate | Graft trades a person's consent at the estate's sign-in provider for a short pass to act for them, through an adapter per provider (decision 0060). Owed in Graft |
 
 ## The tenant and the scope
 

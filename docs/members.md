@@ -54,7 +54,7 @@ is owed (the roadmap).
 | Trellis | Orrery, Prometheus, Loki, Tempo, policy reports, the forge, the registry, the vault, Azure Policy, Vantage (the standard's edition and its exceptions) | Orrery (open findings, verdicts, packs, and, when named, every rule and every waiver it weighed) |
 | Muster | the forges, the identity provider (to sign in to a forge), Orrery's Argo syncs and incidents, each machine's report through Tender | Orrery (repositories, pipelines, services, deployments, issues, and each machine's checkouts) |
 | Dispatch | Orrery, Alertmanager, the events products send it | Annals, Orrery (every incident), an estate's chat, mail, and text services (each product's notices, to channels and to people) |
-| Graft | Orrery's actions and catalog, Dispatch's incidents, Vantage's change feed (what people say on its tickets, by a sweep), the forge (GitHub and GitLab), the agent runtime | Annals (every step of a request), Orrery (a lane's action, each plan's run, and each request as a record), Dispatch (its notices, and each release as a change), Vantage (each request's ticket as an item in its repository's work kind: its notes, claims, questions, and moves), the forge (the commits it lands) |
+| Graft | Orrery's actions and catalog, Dispatch's incidents, Vantage's change feed (what people say on its tickets, by a sweep), the forge (GitHub and GitLab), the agent runtime; owed: the estate's sandbox service and its sign-in provider (decision 0060) | Annals (every step of a request), Orrery (a lane's action, each plan's run, and each request as a record), Dispatch (its notices, and each release as a change), Vantage (each request's ticket as an item in its repository's work kind: its notes, claims, questions, and moves), the forge (the commits it lands) |
 | Rootstock | each environment's apply record beside its state, each cluster's controller, the forge's release tags, the registry | Orrery (environments and landing zones as inventory, owed), Annals (every apply, rollback, and environment change, owed) |
 | Toolshed | the shed file in the estate's repository, each tool's source and its proof, the estate's registry, what each machine holds through Tender (owed) | the estate's registry (every tool and pack it serves), the estate's installers (each pack, rendered), Orrery (admitted tools, packs, and installs as inventory in the `ai_` pack, owed), Annals (owed) |
 
@@ -415,6 +415,22 @@ GitLab, and one runtime. It reaches Vantage through a crossing of its
 own, with its own key: an automation token pinned to one workspace that
 signs in Graft's agent (Vantage 4.26.0). The template and the build-from-an-idea job that
 decision 0009 removed are gone.
+
+Decision 0060 makes Graft the desk for every kind of agent work. None of
+it is built (read on 2026-12-01, at v8.2.0), and each part is on the
+roadmap. An estate writes an agent template for each kind of agent: its
+image, its tools, what it may reach, its budget, and who may hand it
+work (decision GRF-5009). A person hands an item in a hub to a
+template's agent, and Graft works it as it works a request. A run that
+is not a change to a repository has no clone and no landing: it brings
+evidence for each "done when" line, and a person accepts it. No
+credential enters a sandbox. A gate inside Graft gives each tool call
+its authority, as the person where a product already judges each person,
+or as a narrow machine identity through the hub's tool door (decision
+GRF-2009). A run that waits for a person is suspended and resumes in the
+same sandbox (decision GRF-1002). Orrery owes a catalog entry for each
+template and each run, and Vantage owes the hand-off from an item's
+page.
 
 Tending job: fix. It is the hands that change a bed. It changes one
 repository per request. It is also where the suite already bounds a

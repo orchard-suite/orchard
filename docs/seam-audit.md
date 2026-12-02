@@ -60,6 +60,16 @@ adapter per runtime.
 | --- | --- |
 | Graft | one, behind an adapter |
 
+## The sandbox service and an agent's pass: not behind adapters yet
+
+Decision 0060 made both crossings. Read from Graft's repository on
+2026-12-01, at v8.2.0.
+
+| Member | Where it stands |
+| --- | --- |
+| Graft | Two sandbox kinds in its core, picked by one setting. It makes each sandbox pod itself from a manifest the estate owns. No adapter per sandbox service yet |
+| Graft | No crossing to a sign-in provider. A tool call acts only through the hub's tool door |
+
 ## Rule 4 of joining: built the suite's way
 
 | Gap | Members |
