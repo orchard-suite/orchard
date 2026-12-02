@@ -94,7 +94,10 @@ changes to them. The console is where the people who run the platform see
 everything they own and act on it, as lists and actions. A member's
 common lists and actions are reached here. A business app builds its own
 portal and uses Orrery as an API, an inventory, an action runner, and an
-approval system. No business logic lives in Orrery.
+approval system. No business logic lives in Orrery. A leader's page of
+answers is a page of that portal: its back end reads each member as the
+person signed in, and the member that holds a number judges its light,
+against a budget kept on the number (decision 1012).
 
 Its server is TypeScript on Node, read at v2.1.1 on 2026-11-23. It is
 owed in Go, in one release that changes no behavior, after a freeze; its
