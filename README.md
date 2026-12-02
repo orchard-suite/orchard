@@ -42,7 +42,7 @@ Orrery as an API, an inventory, an action runner, and an approval system
 
 ## The members
 
-Each member but two belongs to one of six pillars
+Each member but two belongs to one of seven pillars
 ([docs/pillars.md](docs/pillars.md), decisions 4005 and 4009). Seven own
 a pillar. Two pillars are core, and the other five stand on them:
 Catalog, what an estate has, owned by Orrery, and Intent, what it decided
