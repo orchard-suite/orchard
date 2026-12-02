@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.35.1](https://github.com/orchard-suite/orchard/compare/v1.35.0...v1.35.1) (2026-12-02)
+
+### Bug Fixes
+
+* **orchard:** the readme counts seven pillars ([0148412](https://github.com/orchard-suite/orchard/commit/014841217c7cf3e12861e83c9a7b5a860421c4e0))
+
 ## [1.35.0](https://github.com/orchard-suite/orchard/compare/v1.34.1...v1.35.0) (2026-12-02)
 
 ### Features
