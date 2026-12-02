@@ -537,7 +537,7 @@ above; the shed is a list of tending tools, not a kind of membership.
 | release-damnit | A release tool for one way of working, not a platform service. In the shed. |
 | climb, Rudder, Observatory | Installed tools, not services. In the shed. |
 | Tender | An agent installed on a machine, not a service. In the shed (decisions 0018 and 5003). |
-| Ion | An agent runtime. Graft drives it today. An estate brings its own runtime (decision 0009). |
+| Ion | Archived. It was an agent runtime; Graft now drives Claude Code. An estate brings its own runtime (decision 0009). |
 | SlopDrop | A personal hand-off box. |
 | cli-proxmox | A CLI for one hypervisor. |
 | posture | Retired. Its rules are Trellis's security pack. |
