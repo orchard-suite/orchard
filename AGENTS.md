@@ -43,9 +43,9 @@ Never bring a records folder, a roadmap file, or a diagram file back here;
 
   | File | Document in the hub | Page |
   |---|---|---|
-  | `docs/pillars.md` | `orchard`, beside its pictures | `pillars.md` |
-  | `docs/members.md` | `orchard`, beside its pictures | `members.md` |
-  | `docs/seam.md` | `orchard`, beside its pictures | `seam.md` |
+  | `docs/pillars.md` | `the-map-rated`, beside the pictures of `orchard` | `pillars.md` |
+  | `docs/members.md` | `the-members`, beside the pictures of `orchard` | `members.md` |
+  | `docs/seam.md` | `the-seam`, beside the pictures of `orchard` | `seam.md` |
   | `docs/strategy.md` | `strategy` | `strategy.md` |
   | `docs/quality.md` | `quality` | `quality.md` |
   | `docs/garden.md` | `garden` | `garden.md` |
