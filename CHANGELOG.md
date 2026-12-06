@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.36.0](https://github.com/orchard-suite/orchard/compare/v1.35.2...v1.36.0) (2026-12-06)
+
+### Features
+
+* **orchard:** budgets become forecasts tally explains ([0df204e](https://github.com/orchard-suite/orchard/commit/0df204e39e80e236a191fc6256206c8234f2e4f4))
+
+### Bug Fixes
+
+* **orchard:** name the hub document of each page ([df98e11](https://github.com/orchard-suite/orchard/commit/df98e11468ed27b94a1923836ffe80250d9ed6c4))
+
 ## [1.35.2](https://github.com/orchard-suite/orchard/compare/v1.35.1...v1.35.2) (2026-12-02)
 
 ### Bug Fixes
