@@ -49,7 +49,7 @@ is owed (the roadmap).
 | Orrery | the forge's actions, Annals events, Graft's jobs, Alertmanager; each estate's activity logs, through a reader for each kind of log (decision 6006) | Annals, Dispatch (every action run, as events; every write an activity log records, as `change.written`) |
 | Vantage | Orrery's catalog | none; an inventory of its workspaces is owed (decision 1001) |
 | My Apps | Orrery's catalog and actions, Graft's requests, and, when an estate maps them, its service offerings | Orrery (its list of applications), Graft (a person's report about an app), Vantage (a person's ask about a service offering, as a request, decision 1010) |
-| Tally | Orrery's catalog and the bill in it, Prometheus | Orrery (cost on each namespace), metrics over OTLP |
+| Tally | Orrery's catalog and the bill in it, Prometheus; owed: Annals's change record, to explain a cost that moved (decision 1014) | Orrery (cost on each namespace; owed: each account's cost and its forecast to period end, decisions 4015 and 1015), metrics over OTLP; owed: `cost.period_closed` on the broker |
 | Annals | none | none; everyone posts to it |
 | Trellis | Orrery, Prometheus, Loki, Tempo, policy reports, the forge, the registry, the vault, Azure Policy, Vantage (the standard's edition and its exceptions) | Orrery (open findings, verdicts, packs, and, when named, every rule and every waiver it weighed) |
 | Muster | the forges, the identity provider (to sign in to a forge), Orrery's Argo syncs and incidents, each machine's report through Tender | Orrery (repositories, pipelines, services, deployments, issues, and each machine's checkouts) |
@@ -120,7 +120,10 @@ actions.
 One layer down is the ground, in preview. A blueprint has a ground when an
 estate's model says which of its fields mean loop, friction, and weeds.
 Each entity is then drawn as a bed, worst first. A number field may carry
-a budget, and its stake leans once the number is outside it. The ground
+a budget, and its stake leans once the number is outside it. Today one
+budget holds for every entity of a kind; a budget that reads each
+entity's own bound, with a band for the middle light, is owed (decision
+1015). The ground
 also says where to go first, lists the templates entities were started
 from and which have fallen behind, forecasts which numbers are about to
 leave their budgets, and runs one action on several beds at once. A
@@ -183,6 +186,15 @@ due dates show, and commits on GitHub or GitLab name their item as proof.
 Standing delegations, proposals, risks and requests, forecasts, status
 editions, insights, one program read, and its events on the estate's
 broker are on the roadmap.
+
+It holds the reasons behind what it says is true, as one justification
+graph (decision 0065). A record, a box, a page, a standard's line, a
+proposal, and an item each say what they rest on, with their sources.
+A change to a source marks everything that rests on it stale, up the
+chain, and trust in a claim is worked out from the graph's shape. The
+same graph holds claims about any subject a workspace is about. Its
+evidence ties, conflict quotes, proposal evidence, item pins, and done
+evidence move onto it. None of it is built; it is on the roadmap.
 
 Its server is TypeScript on Bun, read at v4.3.0 on 2026-11-23. It is owed
 in Go, in one release that changes no behavior, after a freeze; its web
@@ -259,6 +271,18 @@ tokens and the work it belongs to. Work a system starts on a model, a
 stage, a job, or a schedule, is owed a second intake: one record per run,
 by operation and unit, from which Tally watches the five shapes that waste
 it (decision 4007).
+
+Its cloud cost is owed a deeper answer (decisions 4015, 1014, and 1015).
+Tally v1.14.0 reads one cloud by resource group and service, for three
+windows, as metrics. It is owed rows by the day, account, resource,
+service, and meter, in FOCUS, the FinOps Foundation's open billing
+shape, with one adapter per cloud. From them it answers what moved
+between any two periods, with price and quantity apart. It explains each
+moved line from the change record Annals keeps, as matched, priced,
+committed, unexplained, or blind, and judges nothing. It forecasts each
+account to period end, beside the actual in the catalog. The budget is
+the estate's own number on the thing, and Orrery judges the light. A
+monthly review, its margins, and who gets what stay the estate's.
 
 ### Annals: Record
 
