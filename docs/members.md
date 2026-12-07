@@ -170,8 +170,9 @@ whose state is read from proof, and work items whose kinds and lifecycles
 are data, which agents claim, work, and hand to each other. Vantage
 tracks the item; the tool that owns the work keeps its content, and
 Vantage never calls a tool. The plan and the work are part of Intent:
-where the estate is going, item by item (decision 4009). It owes
-pushing its items to the catalog (the roadmap).
+where the estate is going, item by item (decision 4009). At v5.12.0,
+read on 2026-12-06, it pushes its kinds and its items to the catalog,
+each item with the evidence that put it in its state.
 
 It is where an estate runs its programs, agents first (decision 0052).
 People own the work; agents run it under a delegation from the owner, and
@@ -183,9 +184,9 @@ wants no mirror moves its open work in once. At v4.17.1, read on 2026-11-28, an
 agent acts as itself for a person, a claim belongs to one run, an item
 has an owner, a delegation, and a scope, a kind builds on another kind,
 due dates show, and commits on GitHub or GitLab name their item as proof.
-Standing delegations, proposals, risks and requests, forecasts, status
-editions, insights, one program read, and its events on the estate's
-broker are on the roadmap.
+At v5.12.0, read on 2026-12-06, standing delegations, proposals, risks
+and requests, forecasts, status editions, insights, one program read, and
+its events on the estate's broker are built too.
 
 It holds the reasons behind what it says is true, as one justification
 graph (decision 0065). A record, a box, a page, a standard's line, a
@@ -196,14 +197,19 @@ same graph holds claims about any subject a workspace is about. Its
 evidence ties, conflict quotes, proposal evidence, item pins, and done
 evidence move onto it. None of it is built; it is on the roadmap.
 
-Its server is TypeScript on Bun, read at v4.3.0 on 2026-11-23. It is owed
+Its server is TypeScript on Bun, read at v5.12.0 on 2026-12-06. It is owed
 in Go, in one release that changes no behavior, after a freeze; its web
 app stays TypeScript (decision 5005).
 
 It is also an estate's wiki, as part of one graph of things, not a
-module beside it (Vantage decision 0004): a page tree, live pages that
-know how fresh they are, comments on a passage, finer access, and shared
-bundles in a Library, all on the roadmap.
+module beside it (Vantage decision 0004). At v5.12.0, read on
+2026-12-06, finer access and shared bundles in a Library are built, and a
+bundle whose audience is public reaches the public as a static site that
+checks judge before it leaves (VAN-3089). A page tree, live pages that
+know how fresh they are, and comments on a passage are on the roadmap. So
+are a Markdown copy of each page of a public site, a count of the
+searches that found nothing (VAN-3127), and changing a box's name or its
+links where it is drawn.
 
 Diagrams written in YAML, laid out and scored by the engine, rendered to
 SVG, PNG, or interactive HTML. A hub keeps every version, merges edits, and
@@ -221,10 +227,11 @@ document: slides in Markdown, each drawn in a layout, that embed the
 document's diagrams live. An organization's designers own its styles and
 publish them to its scopes. Reports stay Orrery's: a deck reads one
 through Orrery's API, and its data blocks use the names of an Orrery
-report's blocks. At v4.20.0, read on 2026-11-28, decks are written,
-checked for fit at every save, rendered, and presented. Styles, their
-builder, PowerPoint export and import, and blocks bound to a source are
-on the roadmap.
+report's blocks. At v5.12.0, read on 2026-12-06, decks are written,
+checked for fit at every save, rendered, and presented, a steward edits a
+style in a builder, and a slide block reads a source. Styles published to
+a scope and PowerPoint export and import have released code, and their
+roadmap items are still open.
 
 Vantage analyzes no source code. A code analyzer is an estate's own
 runner, with its own access. It publishes a first set of pages and a
@@ -232,14 +239,17 @@ diagram into the hub. After that, people and coding agents keep them
 fresh, and the analyzer only reports where they and the code disagree.
 Read on 2026-11-22, on its main branch after v3.1.0: a document keeps
 files it never draws, a repository points at its document with one small
-file, and an onboarding skill offers to write a project's first set. No
-other skill reads that pointer yet (the roadmap).
+file, and an onboarding skill offers to write a project's first set. At
+v5.12.0, read on 2026-12-06, its skills for records, roadmaps, work, and
+programs read that pointer too.
 
 Decision 1001 says a hub pushes an inventory of its workspaces into the
 catalog: the members of each, how many documents and diagrams it holds,
 and the storage it uses. A person sees there only the workspaces they own
-or belong to. At v3.1.0 a hub reads the catalog and writes nothing to it.
-That is owed (the roadmap).
+or belong to. At v5.12.0, read on 2026-12-06, a hub pushes its
+workspaces, documents, registries, records, standards, kinds, items,
+agents, connectors, and publications to the catalog on every change, each
+workspace with its owner and its level.
 
 Tending job: sense. It shows the shape of the system, so a trace can
 follow a problem across it.
