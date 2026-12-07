@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.37.0](https://github.com/orchard-suite/orchard/compare/v1.36.0...v1.37.0) (2026-12-07)
+
+### Features
+
+* **orchard:** one api definition feeds clients ([40ba3b6](https://github.com/orchard-suite/orchard/commit/40ba3b675698b50a9eeece45460525bad8ffaa6d))
+
+### Bug Fixes
+
+* **orchard:** vantage facts read at v5.12.0 ([b4222a3](https://github.com/orchard-suite/orchard/commit/b4222a381640bf2408084a7e962ffc239e713b5b))
+
 ## [1.36.0](https://github.com/orchard-suite/orchard/compare/v1.35.2...v1.36.0) (2026-12-06)
 
 ### Features
