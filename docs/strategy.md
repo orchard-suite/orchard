@@ -234,7 +234,9 @@ fun, never because other products have it or a category is moving.
    estate or depend on one forge. Each row is fixed in the member's own
    repository.
 7. **One shape.** Once the kit gives every member's API the same shape,
-   build generated SDKs over all of them, and one docs site. No command
+   build generated SDKs over all of them, and one docs site, both from
+   each member's one API definition and with any generator swappable
+   (decision 1018). No command
    line is built over them: the console's actions do that job (decision
    1002).
 8. **Admit carefully.** A new member passes the test in `seam.md` and
