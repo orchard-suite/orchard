@@ -6,5 +6,5 @@
 # registry, and the roadmap is a kind of item, both in the same workspace.
 document: orchard
 decisions: ORC
-roadmap: ORCR
+roadmap: ORCW
 watch: [docs/, README.md]

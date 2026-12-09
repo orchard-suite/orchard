@@ -266,8 +266,9 @@ runs once in the path, when the change lands, on the exact tree that
 lands, and the lander signs a proof that it passed. A person's laptop runs
 the check itself. Graft runs it in a sandbox that holds no key, and its
 runner only signs. The release pipeline's first step checks that proof.
-In CI the tests are a witness: they run beside the build, from a clean
-checkout, and the class sets whether a deploy waits for them.
+In CI the tests are a witness: they run beside the build, in a run of
+their own from a clean checkout, and the class sets whether a deploy waits
+for them.
 
 ### Who must see a change before it runs
 
