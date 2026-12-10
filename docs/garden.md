@@ -132,11 +132,12 @@ parts of quality the same way.
 | Sense what it costs | Tally | Partial | Model work is counted by conversation, not by its unit, and nothing watches its shapes. Judged again on 2026-11-25, by decision 4007. |
 | Sense what farmers did | Annals | Partial | Only Orrery, Dispatch, and Graft say they post to it. |
 | Sense friction | Nothing | Gap | No member counts retries, stops, or failed tool calls. A new, small source will, and Orrery will show its numbers (decision 4001). It is not built. |
+| Sense what people can answer | Nothing | Gap | No member counts the asks agent work puts on a person. Decision 4017 makes a person's open asks a budget in the catalog, and work that would ask a person over it waits. It is not built. |
 | Trace a weed to its stem | Dispatch's postmortems, Annals | Partial | A postmortem traces an incident. Nothing links a weed in code to what taught it. |
 | Fix at the source, everywhere | Orrery's actions, Graft | Partial | An action can ask a backend to change many beds. Graft has an agent change one bed per request (decision 0009). No member finds every copy of a weed. |
 | Stake | Trellis in a pipeline, Orrery's scorecards and field budgets | Partial | Orrery keeps a budget beside a number and shows when the number is outside it. The budget shows and stops nothing. Each estate sets its own; the suite ships none. |
 | Fence | Trellis in a pipeline, with waivers; Graft's protected paths | Partial | The fences themselves (required checks, admission, permissions) are the estate's own. No member reads a bed's own laws (decision 4002). |
-| Prune | Tally's right-sizing, Muster's checkouts | Partial | No member finds unused code, stale instructions, or checks that guard nothing. Decision 4002 says how a check is judged: by what it costs and what it caught. Nothing counts either yet. |
+| Prune | Tally's right-sizing, Muster's checkouts | Partial | No member finds unused code or checks that guard nothing. Decision 4002 says how a check is judged: by what it costs and what it caught. Nothing counts either yet. Decision 4018 marks a bed its owner no longer tends and asks to keep, hand on, or archive it. Decision 4019 runs each part of the soil with and without it on each new model, to find stale instructions. Neither is built. Judged again on 2026-12-10. |
 | Soil | Trellis's build pack | Partial | It checks that a bed has an instruction file. It does not judge what the file says. |
 | Seed | Bring your own | Bring your own | Seeds stay with each estate (decision 4001). Orrery's ground lists the templates beds were started from, which beds have fallen behind, and the action that plants a new one. |
 | Nursery | Nothing | Bring your own | An estate picks its own nursery bed. |
