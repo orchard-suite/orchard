@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.39.0](https://github.com/orchard-suite/orchard/compare/v1.38.0...v1.39.0) (2026-12-10)
+
+### Features
+
+* **orchard:** starved work, product pace, line pruning ([6a67eab](https://github.com/orchard-suite/orchard/commit/6a67eaba335354648cb76e79b8aa3de9114da19b))
+
 ## [1.38.0](https://github.com/orchard-suite/orchard/compare/v1.37.0...v1.38.0) (2026-12-10)
 
 ### Features
