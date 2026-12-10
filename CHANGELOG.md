@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.38.0](https://github.com/orchard-suite/orchard/compare/v1.37.0...v1.38.0) (2026-12-10)
+
+### Features
+
+* **orchard:** attention, tending, and soil pruning ([e4ad01e](https://github.com/orchard-suite/orchard/commit/e4ad01ec0e26867668dfd836a07ae94e94a81516))
+
 ## [1.37.0](https://github.com/orchard-suite/orchard/compare/v1.36.0...v1.37.0) (2026-12-07)
 
 ### Features
