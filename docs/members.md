@@ -465,7 +465,14 @@ evidence for each "done when" line, and a person accepts it. No
 credential enters a sandbox. A gate inside Graft gives each tool call
 its authority, as the person where a product already judges each person,
 or as a narrow machine identity through the hub's tool door (decision
-GRF-2009). A run that waits for a person is suspended and resumes in the
+GRF-2009). Decision 1023 has a tool declared once, on a shelf in Graft's
+config, by product and level. A template names tools from the shelf, a
+tool on an MCP server is held by its tools' names, and Graft ships one
+worker that takes an item of any kind with its person's tools. A command
+line tool in a sandbox reaches a host its shelf tool names as the
+person: the gate adds the pass, and the sandbox holds none. None of
+this is built: a template writes each tool's product, scopes, paths, and
+calls out in full (read on 2026-12-11, at v18.5.2). A run that waits for a person is suspended and resumes in the
 same sandbox (decision GRF-1002). Orrery owes a catalog entry for each
 template and each run, and Vantage owes the hand-off from an item's
 page.
