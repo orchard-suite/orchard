@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.41.0](https://github.com/orchard-suite/orchard/compare/v1.40.0...v1.41.0) (2026-12-11)
+
+### Features
+
+* **orchard:** let use pull the roadmap ([101a71d](https://github.com/orchard-suite/orchard/commit/101a71d802839c041a8916666d1e4d32952ea312))
+
 ## [1.40.0](https://github.com/orchard-suite/orchard/compare/v1.39.0...v1.40.0) (2026-12-11)
 
 ### Features
