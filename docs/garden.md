@@ -30,6 +30,15 @@ does.
   soil, stakes, and fences already in it.
 - **Nursery**: one small bed where a change to the platform is tried
   first, before every bed gets it.
+- **Greenhouse**: a cluster where short-lived environments run (decision
+  0070). Rootstock makes it. In it Rootstock stands up the environments a
+  person, a pull request, or an agent needs, and takes them down again. A
+  greenhouse is not a nursery. A nursery is a bed, where a change to the
+  platform is tried first. A greenhouse is a place where software runs
+  for a while. The word is the suite's and names no estate's cluster. An
+  estate that brings its own environment tool has no greenhouse.
+- **Seedling**: one short-lived environment in a greenhouse. It is raised
+  under cover, then planted out or thrown away.
 - **Weed**: something that should not grow, and spreads when copied. A
   lint suppression, a skipped test, a copied block, a waiver with no end.
 - **Stem**: the thing that taught a farmer to make the weed. An example in

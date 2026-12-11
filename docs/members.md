@@ -502,12 +502,20 @@ It has three parts:
   in a cluster, through a controller in the cluster that keeps the
   cluster's record of environments. Read on 2026-11-23, at v4.12.0, in its
   own repository.
-- The hub, one per estate, owed. It shows the whole fleet: every landing
+- The Rootstock hub, one per estate, owed. It shows the whole fleet: every landing
   zone, infrastructure environment, cluster, and application environment,
   the version each runs, the version ready, its runs, its drift, and the
   version of each shared module it runs. It reads the apply records and
   the controllers, and replaces neither. It serves one `/v1` API and the
   one web panel.
+
+Rootstock creates greenhouses (decision 0070). A greenhouse is a cluster
+where short-lived environments run: `infra` builds the cluster, and `dev`
+stands up what runs in it. One such environment is a seedling. A
+greenhouse is a word, never a kind of its own. The documents and the
+Rootstock hub's panel use it, and the Rootstock hub and the catalog know
+a greenhouse as a cluster. Commands and the API keep the word
+environment, since they cover lasting environments too.
 
 The two programs move into one repository, `orchard-suite/rootstock`,
 each keeping its own version (the roadmap).
