@@ -30,7 +30,7 @@ Never bring a records folder, a roadmap file, or a diagram file back here;
   0048): while its decision stands it is strengthened in place, and the hub
   keeps every revision. A decision that is reversed or replaced is
   superseded by a new record.
-- **The roadmap**: items of the kind `ORCR`. An item comes only from a
+- **The roadmap**: items of the kind `ORCW`. An item comes only from a
   record or the build order, carries `owes`, `from`, `section`, and
   `checked` labels, and links its records. Report one done only with a
   version or a commit read from the member's repository. The roadmap's
@@ -61,7 +61,7 @@ suite, made in any conversation on any machine that can reach the hub, is
 written straight into the hub by that conversation, in one pass:
 
 - the record in `ORC`, with the `vantage:decide` skill;
-- an `ORCR` item for each thing the decision leaves owed, linked to the
+- an `ORCW` item for each thing the decision leaves owed, linked to the
   record;
 - the documents here that the decision makes wrong, and their copied
   pages and the views of the document `orchard` in the hub.

@@ -211,11 +211,19 @@ fun, never because other products have it or a category is moving.
 
 ## How it grows
 
-1. **Sense friction first.** `garden.md` rates each tending job. Friction
+Use picks what is worked first (decision 0072). A roadmap item is worked
+now only when it names a cost seen in use: time a person lost, work that
+waited, something that broke, or something nobody was told about. An idea
+from a talk or a study is still written down, and it waits until use
+shows its cost. The steps below are the order the parts depend on each
+other, not the order of work.
+
+1. **Sense friction.** `garden.md` rates each tending job. Friction
    is the one number nothing measures: how often a farmer gets stuck. A
    gardener cannot tend what it cannot see. A new, small source will count
    it and write it to the catalog, with no pages of its own (decision
-   4001). It is not built.
+   4001). It is not built, and it waits until use shows what the missing
+   count costs.
 2. **Give every bed its three numbers.** Loop, friction, and weeds, as
    plain fields on each repository in the catalog, with the five delivery
    measures as the guard.

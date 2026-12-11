@@ -187,14 +187,20 @@ their roadmap rows are done. This table translates until then.
 
 ## Build order
 
-Decision 0007 puts sensing first. A gardener cannot tend what it cannot
-see, and the suite already holds the catalog the other steps need. The
-steps keep their numbers. Their names follow the new map.
+Decision 0007 put sensing first. A gardener cannot tend what it cannot
+see, and the suite already holds the catalog the other steps need.
+
+Decision 0072 changed what this order means. It is the order the steps
+depend on each other. It no longer says what is worked first. Use picks
+that: a roadmap item is worked now only when it names a cost seen in use,
+and the roadmap in the hub says which items do. The steps keep their
+numbers. Their names follow the new map.
 
 1. **Friction (Flow).** Count where farmers get stuck: retries, stops,
    redirects, and failed tool calls per session, as plain numbers on each
    repository. Nothing measures this today. A new, small source will, with
-   no pages of its own (decision 4001). It is not built.
+   no pages of its own (decision 4001). It is not built, and it waits
+   until use shows what the missing count costs (decision 0072).
 2. **The numbers on every bed (Flow and Quality).** The loop, friction,
    and weeds as fields on each repository in the catalog, beside the five
    delivery measures. Muster already writes each pipeline's median
@@ -216,4 +222,4 @@ steps keep their numbers. Their names follow the new map.
 Moving the members to the new map is not a step in this order. It builds
 nothing new. It is renaming, and it gets dearer with every rule written to
 the old names, so it goes first among the work that is only renaming
-(the roadmap, ORCR-21 to ORCR-23).
+(the roadmap, ORCW-21 to ORCW-23).

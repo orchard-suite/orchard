@@ -10,7 +10,7 @@ folders above this file: `../../README.md` and `../../docs/`. Its decision
 records, its roadmap, and its diagrams live in a Vantage hub, and
 `../../vantage.yaml` names them (decision `ORC-0027`). Never edit any of
 them from here; a suite decision is written as an `ORC` record with the
-`vantage:decide` skill, with its `ORCR` items and the document changes in
+`vantage:decide` skill, with its `ORCW` items and the document changes in
 the same pass (decision `ORC-0048`).
 
 | Question | Read |
@@ -30,17 +30,19 @@ the same pass (decision `ORC-0048`).
 
 Use the Vantage plugin's tools. The estate's own Vantage settings map this
 repository to the hub and the workspace; the plugin's `pointer.sh` prints
-them. With `ORC` and `ORCR` as the names in `vantage.yaml`:
+them. With `ORC` and `ORCW` as the names in `vantage.yaml`:
 
 - **Records**: `vantage_outline ORC` lists them, one line each.
   `vantage_find` with `in: ORC` searches them. `vantage_read
   ORC-0013#decision` reads one section. A document that says "decision
   4005" means `ORC-4005`.
-- **Roadmap**: `vantage_outline ORCR` lists the items and their states
-  (`ORCR#planned` for one state). `vantage_read ORCR-9` reads one: who owes
-  it (`owes`), the records it comes from (`from`), its section, its state,
-  and the day it was checked. The page `<workspace>/orchard/roadmap.md`
-  gives the order of the work and the open questions.
+- **Roadmap**: `vantage_outline <workspace>/work/orchard-roadmap` lists
+  the items and their states (add `#planned` for one state). `vantage_read
+  ORCW-9` reads one: who owes it (`owes`), the records it comes from
+  (`from`), its section, its state, and the day it was checked. An item
+  that says `now` names a cost seen in use (decision `ORC-0072`). The page
+  `<workspace>/roadmap/roadmap.md` gives the order the parts depend on
+  each other and the open questions.
 - **Pictures**: `vantage_outline <workspace>/orchard` lists the views, and
   `vantage_render` draws one.
 
