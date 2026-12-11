@@ -41,13 +41,14 @@ write back to it. Annals is the record: the members that act post to it.
 
 Every member pushes an inventory of what it holds into the catalog
 (decision 1001). The catalog lists those things, and the member stays
-their home. Six members write to the catalog today. Vantage's inventory
-is owed (the roadmap).
+their home. Seven members write to the catalog today. Vantage's is
+partly built: a workspace's members, counts, and storage, and the runs
+it tracks, are owed (the roadmap).
 
 | App | Reads | Writes to |
 | --- | --- | --- |
 | Orrery | the forge's actions, Annals events, Graft's jobs, Alertmanager; each estate's activity logs, through a reader for each kind of log (decision 6006) | Annals, Dispatch (every action run, as events; every write an activity log records, as `change.written`) |
-| Vantage | Orrery's catalog | none; an inventory of its workspaces is owed (decision 1001) |
+| Vantage | Orrery's catalog | Orrery (its workspaces, documents, decision records, standards, kinds, items, delegations, agents, routines, job installs, connectors, publications, approvals, labor cost, and Sprout's use; owed: each workspace's members, counts, and storage, and the runs it tracks, decision 1001) |
 | My Apps | Orrery's catalog and actions, Graft's requests, and, when an estate maps them, its service offerings | Orrery (its list of applications), Graft (a person's report about an app), Vantage (a person's ask about a service offering, as a request, decision 1010) |
 | Tally | Orrery's catalog and the bill in it, Prometheus; owed: Annals's change record, to explain a cost that moved (decision 1014) | Orrery (cost on each namespace; owed: each account's cost and its forecast to period end, decisions 4015 and 1015), metrics over OTLP; owed: `cost.period_closed` on the broker |
 | Annals | none | none; everyone posts to it |
