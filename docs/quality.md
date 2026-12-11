@@ -122,7 +122,7 @@ itself.
 | --- | --- | --- | --- |
 | Structure | How the parts may depend on each other, and what the bed is built from. | "The domain never imports the web layer." "No new runtime dependency without an owner." | ArchUnit, ArchUnitNET, dependency-cruiser, import-linter, go-arch-lint, cargo-deny |
 | Contract | What callers were promised. | "No change breaks a caller of this API." | oasdiff, buf, GraphQL Inspector |
-| Behaviour | What holds for every input, or every move of a state machine. | "An incident only moves forward, except to reopen." | fast-check, Hypothesis, rapid, proptest, FsCheck |
+| Behaviour | What holds for every input, or every move of a state machine. | "An incident only moves forward, except to reopen." | fast-check, Hypothesis, rapid, proptest, FsCheck; Bombadil for a page in a browser; TLA+ and Lean for a design or an algorithm |
 | Operation | How a change reaches people. | "A new feature ships switched off." "A migration only goes forward." | The pipeline's own steps, a migration linter such as Squawk |
 
 Structure laws are the oldest idea here. The book *Building Evolutionary
@@ -133,6 +133,13 @@ left the room.
 
 The suite ships none of these tools and names no default. Each was read
 at its repository on 2026-11-18 and found maintained and free to run.
+Bombadil, TLA+, and Lean were read the same way on 2026-12-10.
+
+TLA+ is a model checker and Lean is a proof tool. Each proves a model of
+the design, not the code. So its answer is certain for the model, and
+says nothing about code that has drifted from it. Agents make both cheap
+enough to write. They fit a flow with many states or many devices, and an
+algorithm that must never be wrong.
 
 ### Two sets of laws
 
@@ -364,6 +371,11 @@ product as a claim.
 - **A model's opinion has two uses.** In the top class, as the check from
   outside the builder's context, from a different provider than the
   builder. And where judgment is the point: a design, a plan, a name.
+- **An agent that runs a check is not an opinion.** Tokens an agent
+  spends to write a check, run it, or use the software and keep what it
+  saw are a cost of checking on rungs 1 to 6. The proof is the test
+  result, the picture, or the output, never the agent's word for it. Only
+  a read of the change for an opinion is rung 7.
 - **Every estate reads its own curve.** The studies above describe other
   people's code. Each bed carries two numbers of its own (below). A check
   that costs more than it catches is pruned.
@@ -439,13 +451,13 @@ This table rates the parts that produce it.
 | Bound size | Graft | Partial | Graft lands a clear defect unasked only under a size limit an admin sets. Nothing bounds the size of a change made outside the desk. |
 | Bound reach | Graft | Partial | Graft holds each repository's protected paths to the lane an admin marks. Outside the desk the fence is the forge's own, and on some forges it needs a paid plan. |
 | The estate's laws | Trellis | Covered | Nine packs, the same in the board and in a pipeline. Each rule ships a failing, a passing, and a no-data fixture. |
-| A bed's laws | Nothing | Gap | No member reads which of a repository's checks are laws, or judges whether an owner changed them. |
+| A bed's laws | Nothing | Gap | No member reads which of a repository's checks are laws, or judges whether an owner changed them. Decision 4025, proposed, gives a law a failure line that says what to do instead, makes its exceptions the owner's, and lets one start as a ceiling. Decision 5010, proposed, has each member keep its own bed's laws first. Read on 2026-12-10, no member's check runs a linter beyond its formatter and compiler, and none names its laws. |
 | The door | Graft | Partial | A build that touches a protected path its plan did not name stops, and Graft asks again. A farmer outside the desk has no door but a person. |
 | Class | Trellis's catalog pack | Partial | The pack checks that an app in the catalog has a tier: how much it matters when the app is down. No member reads a class to set the rigor of a change. |
 | Who must see a change | Orrery's approvals | Partial | Orrery asks a person by an action's rules alone. Nothing reads what a change does, so every apply asks, whatever it does. Decisions 6003 and 6004 owe the statement, the judge, and the watch. A change made outside any writer is read from the estate's activity logs, kept as an unstated change, and watched (decision 6006; Orrery v3.7.1, Annals v1.7.1, Dispatch v1.6.1). |
 | Red, then green | Graft | Partial | Asked of every small fix. Not asked of a feature. Since v6.6.0 every criterion of a plan needs a proof before a build lands: a test that shows it, or a screenshot, or an approver's waiver. |
 | Break-it runs | Nothing | Bring your own | The engines are open and free. No member reads what they find. |
-| Proof in an environment | Graft's sandbox | Partial | Each agent session runs in a sandbox of its own. Graft's gate runs the check a repository names in its own file, or its `make check`. A failed gate names the command. Since v7.1.0 a landing whose repository names a check carries a signed proof that names the check and the tree it passed on, and the release pipeline checks it first. A build lands only when its builder says it is finished and each criterion is proven. A preview of a change is the estate's own. |
+| Proof in an environment | Graft's sandbox | Partial | Each agent session runs in a sandbox of its own. Graft's gate runs the check a repository names in its own file, or its `make check`. A failed gate names the command. Since v7.1.0 a landing whose repository names a check carries a signed proof that names the check and the tree it passed on, and the release pipeline checks it first. A build lands only when its builder says it is finished and each criterion is proven. A preview of a change is the estate's own. Decision 1022, proposed, gives each feature a driver that uses it the way a person does, runs the changed features' drivers after a release, and adds an exploring job for what they miss. None is built. |
 | Undo | Graft, and the estate's deploy tool | Partial | Graft names the ticket, its Vantage item since v8.0.0, under every commit, and takes its commits back out when a round sends the build back and none are left. A build that fails its gate stalls, is kept, and never reaches the forge. A landed change whose pipeline is not green stalls the request, and the ticket links the commit and each failed job. A person decides what happens next. A new feature ships switched off. The rollout is the estate's own. |
 | Watch | Dispatch, Muster | Partial | Dispatch holds each incident and its postmortem. Muster counts failed changes and time to restore. A postmortem does not name the law that would have caught it. |
 | Cost of checking | Tally, Muster, Graft | Partial | Tally counts every agent session's tokens and each repository's build cost. Graft keeps what each request's agents spent on its catalog record, by stage: the screen, the plan, and the build with its proof. Muster writes each pipeline's median duration. Nothing joins them per change outside the desk. |
