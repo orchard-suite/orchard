@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.40.0](https://github.com/orchard-suite/orchard/compare/v1.39.0...v1.40.0) (2026-12-11)
+
+### Features
+
+* **orchard:** proof tools and four proposed records ([0dc152c](https://github.com/orchard-suite/orchard/commit/0dc152c91fddafa8bf0c1bcc281c166c3e4b5ec0))
+
 ## [1.39.0](https://github.com/orchard-suite/orchard/compare/v1.38.0...v1.39.0) (2026-12-10)
 
 ### Features
