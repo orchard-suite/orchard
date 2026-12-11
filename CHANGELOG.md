@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.42.0](https://github.com/orchard-suite/orchard/compare/v1.41.0...v1.42.0) (2026-12-11)
+
+### Features
+
+* **orchard:** name the greenhouse and the seedling ([392f4f9](https://github.com/orchard-suite/orchard/commit/392f4f91c80f7fab0e383fd6337ecb2f91dfa4b6))
+
 ## [1.41.0](https://github.com/orchard-suite/orchard/compare/v1.40.0...v1.41.0) (2026-12-11)
 
 ### Features
