@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.43.0](https://github.com/orchard-suite/orchard/compare/v1.42.0...v1.43.0) (2026-12-14)
+
+### Features
+
+* **orchard:** a leader's page is a dashboard ([5ac8d45](https://github.com/orchard-suite/orchard/commit/5ac8d45ea7665b11cc62d3e9c1ddf0270280fcce))
+
 ## [1.42.0](https://github.com/orchard-suite/orchard/compare/v1.41.0...v1.42.0) (2026-12-11)
 
 ### Features
