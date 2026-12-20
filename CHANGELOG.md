@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.45.0](https://github.com/orchard-suite/orchard/compare/v1.44.0...v1.45.0) (2026-12-20)
+
+### Features
+
+* **orchard:** the analyzer shows and judges structure ([a1d9c01](https://github.com/orchard-suite/orchard/commit/a1d9c01a21baacb09ae0d4209a95154c79a3db27))
+
 ## [1.44.0](https://github.com/orchard-suite/orchard/compare/v1.43.1...v1.44.0) (2026-12-20)
 
 ### Features
