@@ -15,7 +15,7 @@ docs, and fictional examples.
 
 **An estate** holds everything that is true only of it: its hosts and
 domains, its deploy overlays, its configuration and secrets, its database
-server (decision 3001), its message broker (decision 1004), its catalog model and pushers, its code analyzers (decision 0014), its chat bots
+server (decision 3001), its message broker (decision 1004), its catalog model and pushers, its document analyzers (decision 0014), its chat bots
 (decision 0015), its device certificates, from its device management or a
 small certificate authority of its own, and the list of addresses its
 device agent posts to (decisions 0018 and 5003), its Trellis packs and waivers, its classes, its lanes
