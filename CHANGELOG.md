@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.44.0](https://github.com/orchard-suite/orchard/compare/v1.43.1...v1.44.0) (2026-12-20)
+
+### Features
+
+* **orchard:** the shed offers an architecture analyzer ([7a1ac43](https://github.com/orchard-suite/orchard/commit/7a1ac4314258c256865da00e4cd5f82388f06044))
+
 ## [1.43.1](https://github.com/orchard-suite/orchard/compare/v1.43.0...v1.43.1) (2026-12-20)
 
 ### Bug Fixes
