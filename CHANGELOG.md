@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.43.1](https://github.com/orchard-suite/orchard/compare/v1.43.0...v1.43.1) (2026-12-20)
+
+### Bug Fixes
+
+* **orchard:** decisions 4025 and 5010 are accepted ([869f2de](https://github.com/orchard-suite/orchard/commit/869f2de7efed57b81bd24bdfed48388d48fd18b7))
+
 ## [1.43.0](https://github.com/orchard-suite/orchard/compare/v1.42.0...v1.43.0) (2026-12-14)
 
 ### Features
