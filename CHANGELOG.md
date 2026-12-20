@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.46.0](https://github.com/orchard-suite/orchard/compare/v1.45.0...v1.46.0) (2026-12-20)
+
+### Features
+
+* **orchard:** name Caliper and redraw its design ([ea77d42](https://github.com/orchard-suite/orchard/commit/ea77d424509b56060c0cfac404e212e9f66c7dde))
+
 ## [1.45.0](https://github.com/orchard-suite/orchard/compare/v1.44.0...v1.45.0) (2026-12-20)
 
 ### Features
