@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.46.1](https://github.com/orchard-suite/orchard/compare/v1.46.0...v1.46.1) (2026-12-21)
+
+### Bug Fixes
+
+* **orchard:** the gate passes inert applies alone ([cf0dc3f](https://github.com/orchard-suite/orchard/commit/cf0dc3feb00b658e7c2ff8e2402d672112b79142))
+
 ## [1.46.0](https://github.com/orchard-suite/orchard/compare/v1.45.0...v1.46.0) (2026-12-20)
 
 ### Features
