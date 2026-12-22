@@ -44,6 +44,8 @@ Only these. Each is a contract the product owns and documents.
 | The agent runtime | product to estate | through an adapter per runtime; the estate brings the runtime and the suite builds none (decision 0009) |
 | The sandbox service | product to estate | through an adapter per service; the estate brings the place its agent sandboxes run, and the suite builds none (decision 0060). Owed in Graft |
 | An agent's pass | product to estate | Graft trades a person's consent at the estate's sign-in provider for a short pass to act for them, through an adapter per provider (decision 0060). Owed in Graft |
+| Shipped jobs | product to estate | a member ships the jobs that work its own model, with each job's rubric, and the estate's runtime reads them from it and lays its own wiring on top: who answers for the job, its agent, its model, and its budget (decision 0060 point 5; Vantage's VAN-3216) |
+| Job scores | estate to product | counts and grades of how the shipped jobs did, never a space, a person, or a run's words, read by the maker only when the estate's admin opts in (decision 0084) |
 
 ## The tenant and the scope
 
