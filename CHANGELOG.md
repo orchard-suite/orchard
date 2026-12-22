@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.46.3](https://github.com/orchard-suite/orchard/compare/v1.46.2...v1.46.3) (2026-12-22)
+
+### Bug Fixes
+
+* **orchard:** name the roadmap by its address ([b741942](https://github.com/orchard-suite/orchard/commit/b741942b63023cc62d07ca90b912d1e3b31fbaa9))
+
 ## [1.46.2](https://github.com/orchard-suite/orchard/compare/v1.46.1...v1.46.2) (2026-12-22)
 
 ### Bug Fixes
