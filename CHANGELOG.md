@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.46.2](https://github.com/orchard-suite/orchard/compare/v1.46.1...v1.46.2) (2026-12-22)
+
+### Bug Fixes
+
+* **orchard:** infra states empty plans from 3.10.1 ([84c9d57](https://github.com/orchard-suite/orchard/commit/84c9d57147cdb87ab85391d6e2e247eee6d7115a))
+
 ## [1.46.1](https://github.com/orchard-suite/orchard/compare/v1.46.0...v1.46.1) (2026-12-21)
 
 ### Bug Fixes
