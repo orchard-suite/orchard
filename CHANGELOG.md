@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.47.0](https://github.com/orchard-suite/orchard/compare/v1.46.3...v1.47.0) (2026-12-23)
+
+### Features
+
+* **orchard:** trellis scores rubrics ([e7dd7d5](https://github.com/orchard-suite/orchard/commit/e7dd7d5065e41bc77afc89c1ee3b61ab04ba8595))
+
 ## [1.46.3](https://github.com/orchard-suite/orchard/compare/v1.46.2...v1.46.3) (2026-12-22)
 
 ### Bug Fixes
