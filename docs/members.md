@@ -52,7 +52,7 @@ it tracks, are owed (the roadmap).
 | My Apps | Orrery's catalog and actions, Graft's requests, and, when an estate maps them, its service offerings | Orrery (its list of applications), Graft (a person's report about an app), Vantage (a person's ask about a service offering, as a request, decision 1010) |
 | Tally | Orrery's catalog and the bill in it, Prometheus; owed: Annals's change record, to explain a cost that moved (decision 1014) | Orrery (cost on each namespace; owed: each account's cost and its forecast to period end, decisions 4015 and 1015), metrics over OTLP; owed: `cost.period_closed` on the broker |
 | Annals | none | none; everyone posts to it |
-| Trellis | Orrery, Prometheus, Loki, Tempo, policy reports, the forge, the registry, the vault, Azure Policy, Vantage (the standard's edition and its exceptions) | Orrery (open findings, verdicts, packs, and, when named, every rule and every waiver it weighed) |
+| Trellis | Orrery, Prometheus, Loki, Tempo, policy reports, the forge, the registry, the vault, Azure Policy, Vantage (the standard's edition and its exceptions) | Orrery (open findings, verdicts, packs, and, when named, every rule, every waiver it weighed, and each rubric's assessments) |
 | Muster | the forges, the identity provider (to sign in to a forge), Orrery's Argo syncs and incidents, each machine's report through Tender | Orrery (repositories, pipelines, services, deployments, issues, and each machine's checkouts) |
 | Dispatch | Orrery, Alertmanager, the events products send it | Annals, Orrery (every incident), an estate's chat, mail, and text services (each product's notices, to channels and to people) |
 | Graft | Orrery's actions and catalog, Dispatch's incidents, Vantage's change feed (what people say on its tickets, by a sweep), the forge (GitHub and GitLab), the agent runtime; owed: the estate's sandbox service and its sign-in provider (decision 0060) | Annals (every step of a request), Orrery (a lane's action, each plan's run, and each request as a record), Dispatch (its notices, and each release as a change), Vantage (each request's ticket as an item in its repository's work kind: its notes, claims, questions, and moves), the forge (the commits it lands) |
@@ -330,6 +330,13 @@ they cannot disagree. Every rule ships a failing, a passing, and a no-data
 fixture. Exceptions carry a reason, an owner, and an end date. The
 access pack judges access grants and how old each application's access
 review is (decision 2001).
+
+It scores rubrics (decision 4027): an estate's own weighted rubric,
+read from the verdicts it already gives, scored on every refresh and kept
+one a day. Each day's score says what moved and why (the estate, what
+could be read, or the rubric) and ranks what to do next. It writes the
+score to the catalog as assessments, in four lists other tools may write
+too, with a scorecard per rubric.
 
 Tending job: stake and fence. A rule on the board shows; the same rule in
 a pipeline stops. Its build pack checks that a repository has an
