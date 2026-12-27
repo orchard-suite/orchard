@@ -250,12 +250,15 @@ other, not the order of work.
 8. **Admit carefully.** A new member passes the test in `seam.md` and
    joins by a decision record. Most tools will not.
 
-The roadmap lists each thing these steps and the decisions leave owed, who
-owes it, and whether it is done. A decision made in any conversation
-lands as a record in the suite's registry, with the roadmap items it owes,
-written by the agent that made it. The suite keeps no inbox in front of
-the registry: how a decision travels there is each estate's own choice
-(decision 0048). The records and the roadmap live in a hub, and
+The suite's roadmap lists what members share: the large outcomes that
+take two or more of them, and work that belongs to every member or to
+the suite itself. What one member owes is on that member's own roadmap,
+as a part of the suite outcome it serves (decision 0027). Each item says
+who owes it and whether it is done. A decision made in any conversation
+lands as a record in the suite's registry, with the roadmap items it
+owes, written by the agent that made it. The suite keeps no inbox in
+front of the registry: how a decision travels there is each estate's own
+choice (decision 0048). The records and the roadmap live in a hub, and
 `vantage.yaml` names them (decision 0027).
 
 ## What is still open

@@ -10,7 +10,7 @@ folders above this file: `../../README.md` and `../../docs/`. Its decision
 records, its roadmap, and its diagrams live in a Vantage hub, and
 `../../vantage.yaml` names them (decision `ORC-0027`). Never edit any of
 them from here; a suite decision is written as an `ORC` record with the
-`vantage:decide` skill, with its `ORCW` items and the document changes in
+`vantage:decide` skill, with the items it owes and the document changes in
 the same pass (decision `ORC-0048`).
 
 | Question | Read |
@@ -23,7 +23,7 @@ the same pass (decision `ORC-0048`).
 | How an estate keeps quality when agents write most changes | `docs/quality.md` |
 | The line between the suite and an estate, and the test for joining | `docs/seam.md`, `docs/seam-audit.md` |
 | What was decided, and why | the registry `vantage.yaml` names (`decisions`), in the hub |
-| What the suite still owes, and what is done | the roadmap kind `vantage.yaml` names (`roadmap`), in the hub, and the document's page `roadmap.md` |
+| What the suite still owes, and what is done | the roadmap kind `vantage.yaml` names (`roadmap`), in the hub, and the document's page `roadmap.md`; what one member owes is on that member's own roadmap |
 | The suite as pictures | the document `vantage.yaml` names (`document`), in the hub |
 
 ## Reading the hub
@@ -43,6 +43,11 @@ them. With `ORC` and `ORCW` as the names in `vantage.yaml`:
   that says `now` names a cost seen in use (decision `ORC-0072`). The page
   `<workspace>/roadmap/roadmap.md` gives the order the parts depend on
   each other and the open questions.
+  The suite's roadmap holds what members share. An item one member owes
+  is on that member's own roadmap, in its own space, and shows as a part
+  of the suite epic it serves (`vantage_outline ORCW-9#parts`). File a new
+  item where its work is: with the one member that does it, or here when
+  two or more must.
 - **Pictures**: `vantage_outline <workspace>/orchard` lists the views, and
   `vantage_render` draws one.
 

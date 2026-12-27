@@ -30,11 +30,15 @@ Never bring a records folder, a roadmap file, or a diagram file back here;
   0048): while its decision stands it is strengthened in place, and the hub
   keeps every revision. A decision that is reversed or replaced is
   superseded by a new record.
-- **The roadmap**: items of the kind `ORCW`. An item comes only from a
-  record or the build order, carries `owes`, `from`, `section`, and
-  `checked` labels, and links its records. Report one done only with a
-  version or a commit read from the member's repository. The roadmap's
-  page, `roadmap.md` in the document, lives only in the hub.
+- **The roadmap**: items of the kind `ORCW`, for what members share: the
+  epics that take two or more members, and work every member, several
+  members, each estate, or the suite itself owes. What one member owes
+  is an item on that member's own roadmap, in its own space, as a part
+  of the suite epic it serves. An item comes only from a record or the
+  build order, carries `owes`, `from`, `section`, and `checked` labels,
+  and links its records. Report one done only with a version or a commit
+  read from the member's repository. The roadmap's page, `roadmap.md` in
+  the document, lives only in the hub.
 - **The diagrams**: the document `orchard`. Its views are edited in the
   hub.
 - **The documents**: each file in `docs/` is copied to a page in the hub
@@ -61,8 +65,9 @@ suite, made in any conversation on any machine that can reach the hub, is
 written straight into the hub by that conversation, in one pass:
 
 - the record in `ORC`, with the `vantage:decide` skill;
-- an `ORCW` item for each thing the decision leaves owed, linked to the
-  record;
+- an item for each thing the decision leaves owed, linked to the record:
+  on the member's own roadmap when one member owes it, and an `ORCW` item
+  when members share it;
 - the documents here that the decision makes wrong, and their copied
   pages and the views of the document `orchard` in the hub.
 
