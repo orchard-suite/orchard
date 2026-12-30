@@ -48,7 +48,7 @@ it tracks, are owed (the roadmap).
 | App | Reads | Writes to |
 | --- | --- | --- |
 | Orrery | the forge's actions, Annals events, Graft's jobs, Alertmanager; each estate's activity logs, through a reader for each kind of log (decision 6006) | Annals, Dispatch (every action run, as events; every write an activity log records, as `change.written`) |
-| Vantage | Orrery's catalog | Orrery (its workspaces, documents, decision records, standards, kinds, items, delegations, agents, routines, job installs, connectors, publications, approvals, labor cost, and Sprout's use; owed: each workspace's members, counts, and storage, and the runs it tracks, decision 1001) |
+| Vantage | Orrery's catalog, the room Graft's sandboxes stand in, and each person's computer through Tender | Orrery (its workspaces, documents, decision records, standards, kinds, items, delegations, agents, routines, job installs, connectors, publications, approvals, labor cost, and Sprout's use; owed: each workspace's members, counts, and storage, and the runs it tracks, decision 1001) |
 | My Apps | Orrery's catalog and actions, Graft's requests, and, when an estate maps them, its service offerings | Orrery (its list of applications), Graft (a person's report about an app), Vantage (a person's ask about a service offering, as a request, decision 1010) |
 | Tally | Orrery's catalog and the bill in it, Prometheus; owed: Annals's change record, to explain a cost that moved (decision 1014) | Orrery (cost on each namespace; owed: each account's cost and its forecast to period end, decisions 4015 and 1015), metrics over OTLP; owed: `cost.period_closed` on the broker |
 | Annals | none | none; everyone posts to it |
@@ -254,6 +254,15 @@ or belong to. At v5.12.0, read on 2026-12-06, a hub pushes its
 workspaces, documents, registries, records, standards, kinds, items,
 agents, connectors, and publications to the catalog on every change, each
 workspace with its owner and its level.
+
+An admin sees what Sprout runs on: each node, whose each sandbox is, and
+what fills first. Graft tells that room on the shared host's line, so the
+hub holds no right in a cluster. A person's own computer tells its
+processor, memory, and disk through Tender, at
+`/tender/v1/readers/vantage`, behind the `device` door. The reader is the
+module `github.com/orchard-suite/vantage/reader`, at `reader/v1.0.0`. A
+chat's title and words are never shown (decision VAN-5104, read on
+2026-12-30 at v11.84.3).
 
 Tending job: sense. It shows the shape of the system, so a trace can
 follow a problem across it.
@@ -583,7 +592,7 @@ holds to tend an estate with the suite (decision 0042).
 | hedge | A CLI and an agent hook that keep an estate's names out of every repository that may not hold them, on every write, commit, push, and post, against a register the estate keeps private (decision 0024). | Fence: the seam itself, in the path of work. |
 | pipelines | The pipeline kit, in `orchard-suite/pipelines`, built, at v2.0.0 (read 2026-11-29). One reusable workflow verifies the landing proof and cuts the version. Composite actions build and publish an image, a Go command line, and an agent plugin, and one action signs, attests, verifies, and tags. Whatever signs runs in the caller's own job, so a signature names the repository that built it. Every member calls it at a major version, and an estate may (decision 5004). | Fence and loop: every pipeline has one shape, and a release waits only for what its class needs. |
 | Caliper | The architecture analyzer, in `orchard-suite/caliper`. Its shell is built, at v0.0.1 (read 2026-12-29): the program, its check, and its release. It measures nothing yet, and all of what follows is owed (decision 0083). A command line program with an agent interface. It runs on a working tree and in the pipeline on the tree that lands. It keeps one graph of facts about a repository: its packages, modules, files, symbols, and Terraform roots, the links between them, what changed and what changes together, what the bed's own linters and scanners found, what the tests covered, and who owns each part. A few readers of its own are fast. The rest read standard files that a tool the bed brings wrote, so it builds no rule engine and no indexer for a language. It runs the bed's own structure laws, and its gate fails on a violation that was not there before, whatever the count (decision 4025). It draws what it finds as pictures, any of them at two commits side by side, and pushes them and its map into a system's documents in Vantage. It carries a method an agent follows to judge a structure, which proposes and never gates a change. It ships no rule, gives no score, nothing requires it, and it writes no reader for Python. | Fence and sense: a bed's structure laws, and the shape they keep. |
-| Tender | The suite's one device agent, in `orchard-suite/tender`, built, at v0.0.6 (read 2026-11-24). It runs as the person and carries Muster's reader, and owes an agent-tooling reader that reports to Toolshed (decision 0042). Each reader stays off until the estate gives it an address. It asks a member before it posts, signs each post with the device certificate's key from the operating system's store, saves its place, and sends again after a failure. An estate with no device management enrolls a machine by sign-in with a step-ca authority, and Tender renews only a certificate it enrolled. It never updates itself (decisions 0018 and 5003). | Sense: what exists only on a machine. |
+| Tender | The suite's one device agent, in `orchard-suite/tender`, built, at v0.0.6 (read 2026-11-24). It runs as the person and carries Muster's reader and Vantage's (v0.0.28, read 2026-12-30), and owes an agent-tooling reader that reports to Toolshed (decision 0042). Each reader stays off until the estate gives it an address. It asks a member before it posts, signs each post with the device certificate's key from the operating system's store, saves its place, and sends again after a failure. An estate with no device management enrolls a machine by sign-in with a step-ca authority, and Tender renews only a certificate it enrolled. It never updates itself (decisions 0018 and 5003). | Sense: what exists only on a machine. |
 
 ## What is not a member
 
