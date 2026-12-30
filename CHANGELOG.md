@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.48.0](https://github.com/orchard-suite/orchard/compare/v1.47.1...v1.48.0) (2026-12-30)
+
+### Features
+
+* **orchard:** say who words and draws a notice ([4791548](https://github.com/orchard-suite/orchard/commit/4791548dd668dba99714dffa589fd30d692a9b25))
+
 ## [1.47.1](https://github.com/orchard-suite/orchard/compare/v1.47.0...v1.47.1) (2026-12-30)
 
 ### Bug Fixes
