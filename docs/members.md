@@ -412,6 +412,13 @@ messages. A person named in an event gets a chat from Dispatch's bot, one
 to one. Every message is stored before it is sent, and keeps the answer
 it got. A product keeps no chat or mail code of its own.
 
+The product owns what a notice says, and Dispatch owns how it looks. A
+product may send a brief with its event: a headline, where it applies,
+when it is due, and a list of what changes. Dispatch draws it as a letter
+or a chat card, so a new look is made once and every product gets it.
+Orrery sends one with each approval it asks for (Dispatch v2.9.0, read on
+2026-12-30).
+
 It speaks as one bot today. Decision 0015 says it will speak as more than
 one: a product whose readers are not the platform team gets a bot named
 for the product. A sender cannot yet read how each of its deliveries
