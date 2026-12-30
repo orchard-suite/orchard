@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.47.1](https://github.com/orchard-suite/orchard/compare/v1.47.0...v1.47.1) (2026-12-30)
+
+### Bug Fixes
+
+* **orchard:** name what tells vantage of its room ([599f62f](https://github.com/orchard-suite/orchard/commit/599f62ffd18bb39a6941be81bc558086127450ad))
+
 ## [1.47.0](https://github.com/orchard-suite/orchard/compare/v1.46.3...v1.47.0) (2026-12-23)
 
 ### Features
