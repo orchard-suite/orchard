@@ -68,6 +68,14 @@ the same person reads the same words in both places.
 | Rootstock | each environment's apply record beside its state, each cluster's controller, the forge's release tags, the registry | Orrery (environments and landing zones as inventory, owed), Annals (every apply, rollback, and environment change, owed) |
 | Toolshed | the shed file in the estate's repository, each tool's source and its proof, the estate's registry, what each machine holds through Tender | the estate's registry (every tool and pack it serves), the estate's installers (each pack, rendered), Orrery (admitted tools, packs, and installs as inventory in the `ai_` pack, owed), Annals (owed) |
 
+Sprout is Vantage's assistant, and it stands beside another member's
+pages too (decision 0063, point 13). The member shows the chat page
+Vantage serves in a side panel, says what the person is looking at, and
+lets Sprout move that page. The member keeps no copy of the chat, so a
+person has one list of conversations everywhere. The panel and its
+messages are one part of the suite's library `ui`. Orrery is the first to
+show it, since v3.111.0, on Vantage v11.178.0 or later (read 2026-12-31).
+
 ## Where each keeps its data
 
 An estate brings one managed Postgres server (decision 3001). Every
@@ -625,6 +633,7 @@ above; the shed is a list of tending tools, not a kind of membership.
 | Tool | Why it stays out |
 | --- | --- |
 | platformkit | A library, not a service. Annals, Dispatch, Graft, My Apps, Tally, and Trellis build on it at v3.19, and Muster at v3.17 (read on 2026-12-30). Orrery and Vantage run its `pagetops` command in their own checks. In the shed. |
+| ui | A library of parts for a member's web pages: the grid, and Sprout's panel. Orrery and Vantage build on it at v0.1.4 (read on 2026-12-31). |
 | hedge | A guard installed on a machine, not a service. In the shed. |
 | release-damnit | A release tool for one way of working, not a platform service. In the shed. |
 | climb, Rudder, Observatory | Installed tools, not services. In the shed. |
