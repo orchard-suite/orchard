@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.51.1](https://github.com/orchard-suite/orchard/compare/v1.51.0...v1.51.1) (2026-12-31)
+
+### Bug Fixes
+
+* **orchard:** correct the ui version orrery uses ([398cce0](https://github.com/orchard-suite/orchard/commit/398cce0b0ecd589a544ad606cfa8be4598e49386))
+
 ## [1.51.0](https://github.com/orchard-suite/orchard/compare/v1.50.0...v1.51.0) (2026-12-31)
 
 ### Features
