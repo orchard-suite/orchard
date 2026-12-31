@@ -28,7 +28,8 @@ again at v1.157.0, for decision 6001. Vantage was read again on
 same day, for decision 3001. Muster, forgitten, Tender, and platformkit
 were read on 2026-11-23, for decision 5003. Tender, Orrery, and Trellis
 were read again on 2026-11-24, at v0.0.6, v2.1.1, and v6.0.0, for
-decision 0042. "Reads" lists the APIs an app's `orrery.yaml` says it
+decision 0042. Toolshed was read on 2026-12-30, at v0.0.30, for decision
+0086. "Reads" lists the APIs an app's `orrery.yaml` says it
 consumes.
 
 ## How they fit together
@@ -45,6 +46,14 @@ their home. Seven members write to the catalog today. Vantage's is
 partly built: a workspace's members, counts, and storage, and the runs
 it tracks, are owed (the roadmap).
 
+An agent gets its instructions and its tools through three members
+(decision 0086). Toolshed holds the estate's one manifest: who gets which
+tools and which layer of instructions, and what each entry inherits from.
+Vantage holds the words of every layer, reads the manifest, and works out
+one stack for each person, builder, and job. Graft starts a sandbox with
+that stack and those tools. A laptop asks Vantage the same question, so
+the same person reads the same words in both places.
+
 | App | Reads | Writes to |
 | --- | --- | --- |
 | Orrery | the forge's actions, Annals events, Graft's jobs, Alertmanager; each estate's activity logs, through a reader for each kind of log (decision 6006) | Annals, Dispatch (every action run, as events; every write an activity log records, as `change.written`) |
@@ -57,7 +66,7 @@ it tracks, are owed (the roadmap).
 | Dispatch | Orrery, Alertmanager, the events products send it | Annals, Orrery (every incident), an estate's chat, mail, and text services (each product's notices, to channels and to people) |
 | Graft | Orrery's actions and catalog, Dispatch's incidents, Vantage's change feed (what people say on its tickets, by a sweep), the forge (GitHub and GitLab), the agent runtime; owed: the estate's sandbox service and its sign-in provider (decision 0060) | Annals (every step of a request), Orrery (a lane's action, each plan's run, and each request as a record), Dispatch (its notices, and each release as a change), Vantage (each request's ticket as an item in its repository's work kind: its notes, claims, questions, and moves), the forge (the commits it lands) |
 | Rootstock | each environment's apply record beside its state, each cluster's controller, the forge's release tags, the registry | Orrery (environments and landing zones as inventory, owed), Annals (every apply, rollback, and environment change, owed) |
-| Toolshed | the shed file in the estate's repository, each tool's source and its proof, the estate's registry, what each machine holds through Tender (owed) | the estate's registry (every tool and pack it serves), the estate's installers (each pack, rendered), Orrery (admitted tools, packs, and installs as inventory in the `ai_` pack, owed), Annals (owed) |
+| Toolshed | the shed file in the estate's repository, each tool's source and its proof, the estate's registry, what each machine holds through Tender | the estate's registry (every tool and pack it serves), the estate's installers (each pack, rendered), Orrery (admitted tools, packs, and installs as inventory in the `ai_` pack, owed), Annals (owed) |
 
 ## Where each keeps its data
 
@@ -555,8 +564,7 @@ Toolshed delivers tools to machines, as Rootstock delivers software to
 environments (decision 0042). It answers one question: what may run on
 an estate's machines, where it came from, and whether it is on every
 machine that should have it. It answers no pillar, and nothing requires
-it. It is owed: `orchard-suite/toolshed` does not exist yet, and its hub
-is built to the suite architecture from its first commit (decision 1007).
+it. Its hub is built to the suite architecture (decision 1007).
 
 - **The shed file** is the estate's desired state. One reviewed file in
   the estate's own repository lists every admitted tool (plugin, skill,
@@ -567,6 +575,13 @@ is built to the suite architecture from its first commit (decision 1007).
   kind of machine: a person's laptop, a headless agent host, a pipeline
   sandbox. It has a version and rings, a canary ring and then everyone. A
   tool goes into a pack only once a second person needs it.
+- **The shed file is also the manifest of layers** (decision 0086). An
+  entry names everything its people get: tools, a layer of instructions, a
+  default persona, and its builders. `under:` says what an entry inherits
+  from: another entry, the organization, or `chart`, as the org chart has
+  it. The words of a layer stay in Vantage. Toolshed answers tools and
+  layers together, for a person and for a builder, and refuses a file with
+  a loop, a missing parent, or a layer with no text.
 - **Intake** checks the strongest proof each source offers and records
   which. An estate that sets a signing key also re-signs everything it
   serves, through the pipeline kit's signing action. Everything is served
