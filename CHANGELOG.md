@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.50.0](https://github.com/orchard-suite/orchard/compare/v1.49.0...v1.50.0) (2026-12-31)
+
+### Features
+
+* **orchard:** one manifest for tools and layers ([5dbcd1e](https://github.com/orchard-suite/orchard/commit/5dbcd1e49b3bd5681f043c54e0ed06ae4862f790))
+
 ## [1.49.0](https://github.com/orchard-suite/orchard/compare/v1.48.0...v1.49.0) (2026-12-31)
 
 ### Features
