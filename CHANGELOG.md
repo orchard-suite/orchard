@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.51.0](https://github.com/orchard-suite/orchard/compare/v1.50.0...v1.51.0) (2026-12-31)
+
+### Features
+
+* **orchard:** sprout beside other members ([3a17ce3](https://github.com/orchard-suite/orchard/commit/3a17ce39ea623690cb1638be33bbf4d4b498e79d))
+
 ## [1.50.0](https://github.com/orchard-suite/orchard/compare/v1.49.0...v1.50.0) (2026-12-31)
 
 ### Features
