@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.52.0](https://github.com/orchard-suite/orchard/compare/v1.51.1...v1.52.0) (2027-01-01)
+
+### Features
+
+* **orchard:** caliper carries a security reviewer ([34f54a2](https://github.com/orchard-suite/orchard/commit/34f54a25454e02d8ac83a3dc2ee605b3d3685b74))
+
 ## [1.51.1](https://github.com/orchard-suite/orchard/compare/v1.51.0...v1.51.1) (2026-12-31)
 
 ### Bug Fixes
