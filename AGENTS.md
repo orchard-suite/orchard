@@ -115,7 +115,8 @@ a diagram file back in the repository, a `vantage.yaml` that is missing, lacks
 a key, or names a hub, and a link to a file that is not there. The hub
 numbers records and refuses a citation to one that does not exist. It then
 runs `hedge audit`, which fails on any estate's name; hedge's hooks also
-check every write, commit, and push.
+check every write, commit, and push. `make scan`, which it runs first, fails
+on a security flaw the change adds, where code-scan is installed.
 
 ## Delivery
 
